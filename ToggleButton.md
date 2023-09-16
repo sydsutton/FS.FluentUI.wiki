@@ -2,8 +2,8 @@
 Fui.toggleButton [
     toggleButton.icon (Fui.icon.toggleLeftFilled [])
     toggleButton.iconPosition.before'
-    toggleButton.checked' isChecked
-    toggleButton.onClick (fun _ -> setIsChecked (isChecked |> not))
+    toggleButton.checked' true
+    toggleButton.onClick (fun _ -> printfn "Toggled")
     toggleButton.text "Toggle"
 ]
 ```
