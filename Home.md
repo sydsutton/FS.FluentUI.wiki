@@ -11,7 +11,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [CompoundButton](https://github.com/sydsutton/FS.FluentUI/wiki/CompoundButton)
 > * [MenuButton](https://github.com/sydsutton/FS.FluentUI/wiki/MenuButton)
 > * [SplitButton](https://github.com/sydsutton/FS.FluentUI/wiki/SplitButton)
-> * ToggleButton
+> * [ToggleButton](https://github.com/sydsutton/FS.FluentUI/wiki/ToggleButton)
 > * CheckBox
 > * Combobox
 > * Dropdown
