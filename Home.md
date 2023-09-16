@@ -1,11 +1,13 @@
 ## FS.FluentUI Wiki
 
-I have done my best to keep the usage of the following components/hooks as similar to the [Microsoft documentation](https://react.fluentui.dev/?path=/docs/concepts-introduction--page) as possible. None of these examples will be all-encompassing, so please check the official documentation for further specifics. 
+I have done my best to keep the usage of the following components/hooks as similar to the [Microsoft documentation](https://react.fluentui.dev/?path=/docs/concepts-introduction--page) as possible. 
+
+None of these examples will be all-encompassing, so please check the official documentation for further specifics. 
 
 ### **Buttons and Form Inputs**
 
 ***
-> * Button
+> * [Button](https://github.com/sydsutton/FS.FluentUI/wiki/Button)
 > * CompoundButton
 > * MenuButton
 > * SplitButton
