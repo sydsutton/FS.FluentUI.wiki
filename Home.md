@@ -8,7 +8,7 @@ None of these examples will be all-encompassing, so please check the official do
 
 ***
 > * [Button](https://github.com/sydsutton/FS.FluentUI/wiki/Button)
-> * CompoundButton
+> * [CompoundButton](https://github.com/sydsutton/FS.FluentUI/wiki/CompoundButton)
 > * MenuButton
 > * SplitButton
 > * ToggleButton
