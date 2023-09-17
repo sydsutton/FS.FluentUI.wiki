@@ -13,16 +13,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [bundleIcon](https://github.com/sydsutton/FS.FluentUI/wiki/bundleIcon)
 > * [tokens](https://github.com/sydsutton/FS.FluentUI/wiki/tokens)
 > * [typographyStyles](https://github.com/sydsutton/FS.FluentUI/wiki/typographyStyles)
-> * teamsDarkTheme
-> * teamsHighContrastTheme
-> * teamsLightTheme
-> * webDarkTheme
-> * webHighContrastTheme
-> * webLightTheme
-> * createDarkTheme
-> * createHighContrastTheme
-> * createLightTheme
-> * createTeamsDarkTheme
+> * [Themes](https://github.com/sydsutton/FS.FluentUI/wiki/Themes)
 
 ### **Buttons and Form Inputs**
 
