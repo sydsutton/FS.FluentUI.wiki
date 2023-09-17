@@ -47,7 +47,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Dialog](https://github.com/sydsutton/FS.FluentUI/wiki/Dialog)
 > * [Divider](https://github.com/sydsutton/FS.FluentUI/wiki/Divider)
 > * [Popover / Positioning](https://github.com/sydsutton/FS.FluentUI/wiki/Popover---Positioning)
-> * Portal
+> * [Portal](https://github.com/sydsutton/FS.FluentUI/wiki/Portal)
 > * Toolbar
 > * ToolbarButton
 > * ToolbarToggleButton
