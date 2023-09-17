@@ -1,6 +1,6 @@
 Because a checkbox's checked state can either be `true`, `false`, or `mixed`, please use the `type CheckState = | Checked | Unchecked | Mixed` in order to determine the checked state.
 
-```
+```fsharp
 [<ReactComponent>]
 let Checkbox () =
     let isChecked1, setIsChecked1 = React.useState Checked
