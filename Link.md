@@ -1,4 +1,4 @@
-```
+```fsharp
 Fui.link [
     link.appearance.subtle
     link.href "/#"
