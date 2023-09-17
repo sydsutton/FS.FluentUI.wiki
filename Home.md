@@ -4,7 +4,7 @@ I have done my best to keep the usage of the following components/hooks as simil
 
 None of these examples will be all-encompassing, so please check the official documentation for further specifics. 
 
-### **Styling and Theming **
+### **Styling and Theming**
 
 ***
 > * FluentProvider
