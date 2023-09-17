@@ -37,17 +37,7 @@ None of these examples will be all-encompassing, so please check the official do
 
 ***
 > * [Accordion](https://github.com/sydsutton/FS.FluentUI/wiki/Accordion)
-> * Menu
-> * MenuDivider
-> * MenuGroup
-> * MenuGroupHeader
-> * MenuItem
-> * MenuItemCheckbox
-> * MenuItemRadio
-> * MenuList
-> * MenuPopover
-> * MenuSplitGroup
-> * MenuTrigger
+> * [Menu](https://github.com/sydsutton/FS.FluentUI/wiki/Menu)
 > * Tab
 > * TabList
 
