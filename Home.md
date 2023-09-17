@@ -62,6 +62,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Popover / Positioning](https://github.com/sydsutton/FS.FluentUI/wiki/Popover---Positioning)
 > * [Portal](https://github.com/sydsutton/FS.FluentUI/wiki/Portal)
 > * [Toolbar](https://github.com/sydsutton/FS.FluentUI/wiki/Toolbar)
+> * [Toast / useToastController (incomplete)](https://github.com/sydsutton/FS.FluentUI/wiki/Toast---useToastController)
 
 ### **Display and Status**
 
