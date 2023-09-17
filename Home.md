@@ -97,7 +97,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * Alert
 > * InfoLabel
 > * [Virtualizer / useStaticVirtualizerMeasure](https://github.com/sydsutton/FS.FluentUI/wiki/Virtualizer---useStaticVirtualizerMeasure)
-> * VirtualizerScrollView
+> * [VirtualizerScrollView](https://github.com/sydsutton/FS.FluentUI/wiki/VirtualizerScrollView)
 > * VirtualizerScrollViewDynamic  
 > * Tag 
 > * TagGroup
