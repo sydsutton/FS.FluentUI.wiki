@@ -74,7 +74,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [ProgressBar](https://github.com/sydsutton/FS.FluentUI/wiki/ProgressBar)
 > * [Spinner](https://github.com/sydsutton/FS.FluentUI/wiki/Spinner)
 > * [Text](https://github.com/sydsutton/FS.FluentUI/wiki/Text)
-> * Tooltip
+> * [Tooltip](https://github.com/sydsutton/FS.FluentUI/wiki/Tooltip)
 
 ### **Utilities**
 
