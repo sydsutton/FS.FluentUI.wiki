@@ -69,7 +69,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Badge](https://github.com/sydsutton/FS.FluentUI/wiki/Badge)
 > * [CounterBadge](https://github.com/sydsutton/FS.FluentUI/wiki/CounterBadge)
 > * [PresenceBadge](https://github.com/sydsutton/FS.FluentUI/wiki/PresenceBadge)
-> * Image
+> * [Image](https://github.com/sydsutton/FS.FluentUI/wiki/Image)
 > * Persona
 > * ProgressBar
 > * Spinner
