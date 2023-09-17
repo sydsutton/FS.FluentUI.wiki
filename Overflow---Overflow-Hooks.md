@@ -1,3 +1,4 @@
+Other `Overflow` hooks not in this example but are accessible: `useIsOverflowGroupVisible`, `useOverflowCount`
 ```fsharp
 type Styles = { overflow: string }
 
