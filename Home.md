@@ -28,8 +28,7 @@ None of these examples will be all-encompassing, so please check the official do
 ### **Lists, Grids, and Trees**
 
 ***
-> * DataGrid
-> * DataGridSelectionCell
+> * [DataGrid / createTableColumn](https://github.com/sydsutton/FS.FluentUI/wiki/DataGrid---createTableColumn)
 > * Table
 > * Tree
 > * FlatTree
