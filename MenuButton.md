@@ -1,4 +1,4 @@
-```
+```fsharp
 Fui.menuButton [
     menuButton.icon (Fui.icon.calendar3DayFilled [])
     menuButton.onClick (fun _ -> printfn "menuButton clicked")
