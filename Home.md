@@ -7,7 +7,7 @@ None of these examples will be all-encompassing, so please check the official do
 ### **Styling and Theming**
 
 ***
-> * FluentProvider
+> * [FluentProvider / BrandVariants](https://github.com/sydsutton/FS.FluentUI/wiki/FluentProvider---BrandVariants)
 > * makeStyles
 > * makeResetStyles
 > * bundleIcon
