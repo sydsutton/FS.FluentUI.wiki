@@ -43,10 +43,7 @@ None of these examples will be all-encompassing, so please check the official do
 ### **Surfaces**
 
 ***
-> * Card
-> * CardFooter
-> * CardHeader
-> * CardPreview
+> * [Card](https://github.com/sydsutton/FS.FluentUI/wiki/Card)
 > * Dialog
 > * DialogTrigger
 > * DialogSurface
