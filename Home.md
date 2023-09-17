@@ -12,7 +12,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [makeResetStyles](https://github.com/sydsutton/FS.FluentUI/wiki/makeResetStyles)
 > * [bundleIcon](https://github.com/sydsutton/FS.FluentUI/wiki/bundleIcon)
 > * [tokens](https://github.com/sydsutton/FS.FluentUI/wiki/tokens)
-> * typographyStyles
+> * [typographyStyles](https://github.com/sydsutton/FS.FluentUI/wiki/typographyStyles)
 > * teamsDarkTheme
 > * teamsHighContrastTheme
 > * teamsLightTheme
