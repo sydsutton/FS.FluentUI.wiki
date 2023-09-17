@@ -1,6 +1,4 @@
 ```fsharp
-open FS.FluentUI.V8toV9
-
 type Column = { Columnkey: string; Label: string }
 type Icon = { Label: string; Icon: ReactElement }
 type Status = { Label: string; Status: IPresenceBadgeProp list }
@@ -118,67 +116,49 @@ let DataGridTest () =
         ]
     ]
 
-    Fui.stack [
-        stack.horizontal false
-        stack.children [
-            Html.ul (
-                items |> List.map (fun i ->
-                    Html.li [
-                        prop.key i.File.Label
-                        prop.children [
-                            Fui.checkbox [
-                                checkbox.label i.File.Label
-                                checkbox.checked' (selectedRows |> List.contains i.File.Label)
-                            ]
-                        ]
+    Fui.dataGrid [
+        dataGrid.items items
+        dataGrid.columns columns
+        dataGrid.sortable true
+        dataGrid.selectionAppearance.brand
+        dataGrid.selectionMode.multiselect
+        dataGrid.selectedItems selectedRows
+        dataGrid.sortState sortState
+        dataGrid.onSortChange (fun s -> setSortState s)
+        dataGrid.resizableColumns true
+        dataGrid.columnSizingOptions columnSizingOptions
+        dataGrid.getRowId (fun i -> i.File.Label)
+        dataGrid.onSelectionChange (fun data -> setSelectedRows data.selectedItems)
+        dataGrid.children [
+            Fui.dataGridHeader [
+                Fui.dataGridRow [
+                    dataGridRow.selectionCell [
+                        tableSelectionCell.ariaLabel "Select all rows"
                     ]
-                )
-            )
-            Fui.dataGrid [
-                dataGrid.items items
-                dataGrid.columns columns
-                dataGrid.sortable true
-                dataGrid.selectionAppearance.brand
-                dataGrid.selectionMode.multiselect
-                dataGrid.selectedItems selectedRows
-                dataGrid.sortState sortState
-                dataGrid.onSortChange (fun s -> setSortState s)
-                dataGrid.resizableColumns true
-                dataGrid.columnSizingOptions columnSizingOptions
-                dataGrid.getRowId (fun i -> i.File.Label)
-                dataGrid.onSelectionChange (fun data -> setSelectedRows data.selectedItems)
-                dataGrid.children [
-                    Fui.dataGridHeader [
-                        Fui.dataGridRow [
-                            dataGridRow.selectionCell [
-                                tableSelectionCell.ariaLabel "Select all rows"
-                            ]
-                            dataGridRow.children (fun tcd _ ->
-                                Fui.dataGridHeaderCell [
-                                    tcd.renderHeaderCell()
-                                ]
-                            )
+                    dataGridRow.children (fun tcd _ ->
+                        Fui.dataGridHeaderCell [
+                            tcd.renderHeaderCell()
                         ]
-                    ]
-                    Fui.dataGridBody [
-                        dataGridBody.children (fun (trd: TableRowData<Item, int>) ->
-                            Fui.dataGridRow [
-                                dataGridRow.key trd.rowId
-                                dataGridRow.selectionCell [
-                                    tableSelectionCell.ariaLabel "Select row"
+                    )
+                ]
+            ]
+            Fui.dataGridBody [
+                dataGridBody.children (fun (trd: TableRowData<Item, int>) ->
+                    Fui.dataGridRow [
+                        dataGridRow.key trd.rowId
+                        dataGridRow.selectionCell [
+                            tableSelectionCell.ariaLabel "Select row"
+                        ]
+                        dataGridRow.children (fun (tcd: TableColumnDefinition<Item, int>) _ ->
+                            Fui.dataGridCell [
+                                dataGridCell.key tcd.columnId
+                                dataGridCell.children [
+                                    tcd.renderCell(trd.item)
                                 ]
-                                dataGridRow.children (fun (tcd: TableColumnDefinition<Item, int>) _ ->
-                                    Fui.dataGridCell [
-                                        dataGridCell.key tcd.columnId
-                                        dataGridCell.children [
-                                            tcd.renderCell(trd.item)
-                                        ]
-                                    ]
-                                )
                             ]
                         )
                     ]
-                ]
+                )
             ]
         ]
     ]
