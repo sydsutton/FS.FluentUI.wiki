@@ -44,12 +44,7 @@ None of these examples will be all-encompassing, so please check the official do
 
 ***
 > * [Card](https://github.com/sydsutton/FS.FluentUI/wiki/Card)
-> * Dialog
-> * DialogTrigger
-> * DialogSurface
-> * DialogTitle
-> * DialogBody
-> * DialogActions
+> * [Dialog](https://github.com/sydsutton/FS.FluentUI/wiki/Dialog)
 > * Divider
 > * Popover
 > * PopoverSurface
