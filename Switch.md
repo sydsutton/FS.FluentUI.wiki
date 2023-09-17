@@ -1,4 +1,4 @@
-```
+```fsharp
 [<ReactComponent>]
 let SwitchTest() =
     let checked', setChecked = React.useState false
