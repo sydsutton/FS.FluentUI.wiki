@@ -86,6 +86,6 @@ None of these examples will be all-encompassing, so please check the official do
 > * [useFocusableGroup](https://github.com/sydsutton/FS.FluentUI/wiki/useFocusableGroup)
 > * [useFocusFinders](https://github.com/sydsutton/FS.FluentUI/wiki/useFocusFinders)
 > * useKeyboardNavAttribute
-> * useModalAttributes
+> * [useModalAttributes](https://github.com/sydsutton/FS.FluentUI/wiki/useModalAttributes)
 > * useTabster
 > * useTabsterAttributes
