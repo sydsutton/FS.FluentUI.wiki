@@ -4,6 +4,26 @@ I have done my best to keep the usage of the following components/hooks as simil
 
 None of these examples will be all-encompassing, so please check the official documentation for further specifics. 
 
+### **Styling and Theming **
+
+***
+> * FluentProvider
+> * makeStyles
+> * makeResetStyles
+> * bundleIcon
+> * tokens
+> * typographyStyles
+> * teamsDarkTheme
+> * teamsHighContrastTheme
+> * teamsLightTheme
+> * webDarkTheme
+> * webHighContrastTheme
+> * webLightTheme
+> * createDarkTheme
+> * createHighContrastTheme
+> * createLightTheme
+> * createTeamsDarkTheme
+
 ### **Buttons and Form Inputs**
 
 ***
@@ -73,25 +93,6 @@ None of these examples will be all-encompassing, so please check the official do
 > * Title2
 > * Title3
 > * Tooltip
-
-### **Theming**
-
-***
-> * FluentProvider
-> * PopoverSurface
-> * PopoverTrigger
-> * tokens
-> * teamsDarkTheme
-> * teamsHighContrastTheme
-> * teamsLightTheme
-> * webDarkTheme
-> * webHighContrastTheme
-> * webLightTheme
-> * typographyStyles
-> * createDarkTheme
-> * createHighContrastTheme
-> * createLightTheme
-> * createTeamsDarkTheme
 
 ### **Utilities**
 
