@@ -10,7 +10,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [FluentProvider / BrandVariants](https://github.com/sydsutton/FS.FluentUI/wiki/FluentProvider---BrandVariants)
 > * [makeStyles](https://github.com/sydsutton/FS.FluentUI/wiki/makeStyles)
 > * [makeResetStyles](https://github.com/sydsutton/FS.FluentUI/wiki/makeResetStyles)
-> * bundleIcon
+> * [bundleIcon](https://github.com/sydsutton/FS.FluentUI/wiki/bundleIcon)
 > * tokens
 > * typographyStyles
 > * teamsDarkTheme
