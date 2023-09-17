@@ -1,4 +1,4 @@
-```
+```fsharp
 Fui.button [
     button.text "Testing"
     button.icon (
