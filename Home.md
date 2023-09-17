@@ -12,7 +12,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [MenuButton](https://github.com/sydsutton/FS.FluentUI/wiki/MenuButton)
 > * [SplitButton](https://github.com/sydsutton/FS.FluentUI/wiki/SplitButton)
 > * [ToggleButton](https://github.com/sydsutton/FS.FluentUI/wiki/ToggleButton)
-> * CheckBox
+> * [Checkbox](https://github.com/sydsutton/FS.FluentUI/wiki/Checkbox)
 > * Combobox
 > * Dropdown
 > * Listbox
