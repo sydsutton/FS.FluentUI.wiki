@@ -16,7 +16,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Combobox / Option](https://github.com/sydsutton/FS.FluentUI/wiki/Combobox)
 > * [Dropdown / OptionGroup](https://github.com/sydsutton/FS.FluentUI/wiki/Dropdown--OptionGroup)
 > * [Field](https://github.com/sydsutton/FS.FluentUI/wiki/Field)
-> * Input
+> * [Input](https://github.com/sydsutton/FS.FluentUI/wiki/Input)
 > * Label
 > * Link
 > * Radio
