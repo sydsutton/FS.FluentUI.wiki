@@ -64,7 +64,7 @@ None of these examples will be all-encompassing, so please check the official do
 ### **Display and Status**
 
 ***
-> * Avatar
+> * [Avatar](https://github.com/sydsutton/FS.FluentUI/wiki/Avatar)
 > * AvatarGroup
 > * Badge
 > * CounterBadge
