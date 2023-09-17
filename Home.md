@@ -21,7 +21,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Radio / RadioGroup](https://github.com/sydsutton/FS.FluentUI/wiki/Radio---RadioGroup)
 > * [Select](https://github.com/sydsutton/FS.FluentUI/wiki/Select)
 > * [Slider](https://github.com/sydsutton/FS.FluentUI/wiki/Slider)
-> * SpinButton
+> * [SpinButton](https://github.com/sydsutton/FS.FluentUI/wiki/SpinButton)
 > * TextArea
 > * Switch
 
