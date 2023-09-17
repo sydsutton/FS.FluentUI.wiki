@@ -96,6 +96,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Drawer](https://github.com/sydsutton/FS.FluentUI/wiki/Drawer)
 > * [Alert](https://github.com/sydsutton/FS.FluentUI/wiki/Alert)
 > * [InfoLabel](https://github.com/sydsutton/FS.FluentUI/wiki/InfoLabel)
+> * [InfoButton](https://github.com/sydsutton/FS.FluentUI/wiki/InfoButton)
 > * [Virtualizer / useStaticVirtualizerMeasure](https://github.com/sydsutton/FS.FluentUI/wiki/Virtualizer---useStaticVirtualizerMeasure)
 > * [VirtualizerScrollView](https://github.com/sydsutton/FS.FluentUI/wiki/VirtualizerScrollView)
 > * VirtualizerScrollViewDynamic  
