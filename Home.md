@@ -23,7 +23,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Slider](https://github.com/sydsutton/FS.FluentUI/wiki/Slider)
 > * [SpinButton](https://github.com/sydsutton/FS.FluentUI/wiki/SpinButton)
 > * [TextArea](https://github.com/sydsutton/FS.FluentUI/wiki/TextArea)
-> * Switch
+> * [Switch](https://github.com/sydsutton/FS.FluentUI/wiki/Switch)
 
 ### **Lists, Grids, and Trees**
 
