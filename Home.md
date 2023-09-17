@@ -67,7 +67,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Avatar](https://github.com/sydsutton/FS.FluentUI/wiki/Avatar)
 > * [AvatarGroup](https://github.com/sydsutton/FS.FluentUI/wiki/AvatarGroup)
 > * [Badge](https://github.com/sydsutton/FS.FluentUI/wiki/Badge)
-> * CounterBadge
+> * [CounterBadge](https://github.com/sydsutton/FS.FluentUI/wiki/CounterBadge)
 > * [PresenceBadge](https://github.com/sydsutton/FS.FluentUI/wiki/PresenceBadge)
 > * Image
 > * Persona
