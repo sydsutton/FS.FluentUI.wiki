@@ -19,7 +19,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Input / Label](https://github.com/sydsutton/FS.FluentUI/wiki/Input---Label)
 > * [Link](https://github.com/sydsutton/FS.FluentUI/wiki/Link)
 > * [Radio / RadioGroup](https://github.com/sydsutton/FS.FluentUI/wiki/Radio---RadioGroup)
-> * Select
+> * [Select](https://github.com/sydsutton/FS.FluentUI/wiki/Select)
 > * Slider
 > * SpinButton
 > * TextArea
