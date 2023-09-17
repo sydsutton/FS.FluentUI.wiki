@@ -1,4 +1,4 @@
-```
+```fsharp
 open FS.FluentUI.V8toV9
 
 let SelectTest() =
