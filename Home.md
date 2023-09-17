@@ -17,7 +17,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Dropdown / OptionGroup](https://github.com/sydsutton/FS.FluentUI/wiki/Dropdown--OptionGroup)
 > * [Field](https://github.com/sydsutton/FS.FluentUI/wiki/Field)
 > * [Input / Label](https://github.com/sydsutton/FS.FluentUI/wiki/Input---Label)
-> * Link
+> * [Link](https://github.com/sydsutton/FS.FluentUI/wiki/Link)
 > * Radio
 > * RadioGroup
 > * Select
