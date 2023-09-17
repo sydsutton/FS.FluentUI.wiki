@@ -72,7 +72,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Image](https://github.com/sydsutton/FS.FluentUI/wiki/Image)
 > * [Persona](https://github.com/sydsutton/FS.FluentUI/wiki/Persona)
 > * [ProgressBar](https://github.com/sydsutton/FS.FluentUI/wiki/ProgressBar)
-> * Spinner
+> * [Spinner](https://github.com/sydsutton/FS.FluentUI/wiki/Spinner)
 > * Body
 > * Caption
 > * Display
