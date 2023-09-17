@@ -13,10 +13,9 @@ None of these examples will be all-encompassing, so please check the official do
 > * [SplitButton](https://github.com/sydsutton/FS.FluentUI/wiki/SplitButton)
 > * [ToggleButton](https://github.com/sydsutton/FS.FluentUI/wiki/ToggleButton)
 > * [Checkbox](https://github.com/sydsutton/FS.FluentUI/wiki/Checkbox)
-> * Combobox
+> * [Combobox / Option](https://github.com/sydsutton/FS.FluentUI/wiki/Combobox)
 > * Dropdown
 > * Listbox
-> * Option
 > * OptionGroup
 > * Field
 > * Input
