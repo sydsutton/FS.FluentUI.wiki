@@ -46,12 +46,8 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Card](https://github.com/sydsutton/FS.FluentUI/wiki/Card)
 > * [Dialog](https://github.com/sydsutton/FS.FluentUI/wiki/Dialog)
 > * [Divider](https://github.com/sydsutton/FS.FluentUI/wiki/Divider)
-> * Popover
-> * PopoverSurface
-> * PopoverTrigger
+> * [Popover / Positioning](https://github.com/sydsutton/FS.FluentUI/wiki/Popover---Positioning)
 > * Portal
-> * PopoverSurface
-> * PopoverTrigger
 > * Toolbar
 > * ToolbarButton
 > * ToolbarToggleButton
