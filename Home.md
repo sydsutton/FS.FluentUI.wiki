@@ -71,7 +71,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [PresenceBadge](https://github.com/sydsutton/FS.FluentUI/wiki/PresenceBadge)
 > * [Image](https://github.com/sydsutton/FS.FluentUI/wiki/Image)
 > * [Persona](https://github.com/sydsutton/FS.FluentUI/wiki/Persona)
-> * ProgressBar
+> * [ProgressBar](https://github.com/sydsutton/FS.FluentUI/wiki/ProgressBar)
 > * Spinner
 > * Body
 > * Caption
