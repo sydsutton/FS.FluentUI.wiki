@@ -20,7 +20,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Link](https://github.com/sydsutton/FS.FluentUI/wiki/Link)
 > * [Radio / RadioGroup](https://github.com/sydsutton/FS.FluentUI/wiki/Radio---RadioGroup)
 > * [Select](https://github.com/sydsutton/FS.FluentUI/wiki/Select)
-> * Slider
+> * [Slider](https://github.com/sydsutton/FS.FluentUI/wiki/Slider)
 > * SpinButton
 > * TextArea
 > * Switch
