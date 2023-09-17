@@ -45,7 +45,7 @@ None of these examples will be all-encompassing, so please check the official do
 ***
 > * [Card](https://github.com/sydsutton/FS.FluentUI/wiki/Card)
 > * [Dialog](https://github.com/sydsutton/FS.FluentUI/wiki/Dialog)
-> * Divider
+> * [Divider](https://github.com/sydsutton/FS.FluentUI/wiki/Divider)
 > * Popover
 > * PopoverSurface
 > * PopoverTrigger
