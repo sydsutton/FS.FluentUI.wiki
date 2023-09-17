@@ -93,7 +93,7 @@ None of these examples will be all-encompassing, so please check the official do
 
 
 ***
-> * Drawer
+> * [Drawer](https://github.com/sydsutton/FS.FluentUI/wiki/Drawer)
 > * Alert
 > * InfoLabel
 > * [Virtualizer / useStaticVirtualizerMeasure](https://github.com/sydsutton/FS.FluentUI/wiki/Virtualizer---useStaticVirtualizerMeasure)
