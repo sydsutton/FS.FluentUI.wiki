@@ -18,8 +18,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Field](https://github.com/sydsutton/FS.FluentUI/wiki/Field)
 > * [Input / Label](https://github.com/sydsutton/FS.FluentUI/wiki/Input---Label)
 > * [Link](https://github.com/sydsutton/FS.FluentUI/wiki/Link)
-> * Radio
-> * RadioGroup
+> * [Radio / RadioGroup](https://github.com/sydsutton/FS.FluentUI/wiki/Radio---RadioGroup)
 > * Select
 > * Slider
 > * SpinButton
