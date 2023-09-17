@@ -1,4 +1,4 @@
-```
+```fsharp
 Fui.compoundButton [
     compoundButton.appearance.primary
     compoundButton.text "This should be the main text"
