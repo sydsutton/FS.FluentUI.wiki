@@ -68,7 +68,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [AvatarGroup](https://github.com/sydsutton/FS.FluentUI/wiki/AvatarGroup)
 > * [Badge](https://github.com/sydsutton/FS.FluentUI/wiki/Badge)
 > * CounterBadge
-> * PresenceBadge
+> * [PresenceBadge](https://github.com/sydsutton/FS.FluentUI/wiki/PresenceBadge)
 > * Image
 > * Persona
 > * ProgressBar
