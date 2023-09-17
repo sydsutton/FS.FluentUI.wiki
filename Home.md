@@ -31,7 +31,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [DataGrid / createTableColumn](https://github.com/sydsutton/FS.FluentUI/wiki/DataGrid---createTableColumn)
 > * [Table](https://github.com/sydsutton/FS.FluentUI/wiki/Table)
 > * [Tree](https://github.com/sydsutton/FS.FluentUI/wiki/Tree)
-> * FlatTree
+> * [FlatTree / useHeadlessFlatTree_unstable](https://github.com/sydsutton/FS.FluentUI/wiki/FlatTree---useHeadlessFlatTree_unstable)
 
 ### **Menus and Navigation**
 
