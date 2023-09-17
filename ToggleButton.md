@@ -1,4 +1,4 @@
-```
+```fsharp
 Fui.toggleButton [
     toggleButton.icon (Fui.icon.toggleLeftFilled [])
     toggleButton.iconPosition.before'
