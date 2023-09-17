@@ -100,8 +100,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Virtualizer / useStaticVirtualizerMeasure](https://github.com/sydsutton/FS.FluentUI/wiki/Virtualizer---useStaticVirtualizerMeasure)
 > * [VirtualizerScrollView](https://github.com/sydsutton/FS.FluentUI/wiki/VirtualizerScrollView)
 > * VirtualizerScrollViewDynamic  
-> * Tag 
-> * TagGroup
+> * [Tag / TagGroup](https://github.com/sydsutton/FS.FluentUI/wiki/Tag---TagGroup)
 > * InteractionTag 
 > * Breadcrumb 
 > * Searchbox 
