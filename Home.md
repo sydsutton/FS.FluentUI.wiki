@@ -30,7 +30,7 @@ None of these examples will be all-encompassing, so please check the official do
 ***
 > * [DataGrid / createTableColumn](https://github.com/sydsutton/FS.FluentUI/wiki/DataGrid---createTableColumn)
 > * [Table](https://github.com/sydsutton/FS.FluentUI/wiki/Table)
-> * Tree
+> * [Tree](https://github.com/sydsutton/FS.FluentUI/wiki/Tree)
 > * FlatTree
 
 ### **Menus and Navigation**
