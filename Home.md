@@ -73,16 +73,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Persona](https://github.com/sydsutton/FS.FluentUI/wiki/Persona)
 > * [ProgressBar](https://github.com/sydsutton/FS.FluentUI/wiki/ProgressBar)
 > * [Spinner](https://github.com/sydsutton/FS.FluentUI/wiki/Spinner)
-> * Body
-> * Caption
-> * Display
-> * Headline
-> * LargeTitle
-> * Subheadline
-> * Text
-> * Title1
-> * Title2
-> * Title3
+> * [Text](https://github.com/sydsutton/FS.FluentUI/wiki/Text)
 > * Tooltip
 
 ### **Utilities**
