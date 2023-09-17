@@ -1,4 +1,4 @@
-```
+```fsharp
 Fui.menu [
     Fui.menuTrigger [
         menuTrigger.disableButtonEnhancement true
