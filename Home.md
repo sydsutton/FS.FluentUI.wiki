@@ -36,7 +36,7 @@ None of these examples will be all-encompassing, so please check the official do
 ### **Menus and Navigation**
 
 ***
-> * Accordion
+> * [Accordion](https://github.com/sydsutton/FS.FluentUI/wiki/Accordion)
 > * Menu
 > * MenuDivider
 > * MenuGroup
