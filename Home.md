@@ -101,6 +101,6 @@ None of these examples will be all-encompassing, so please check the official do
 > * [VirtualizerScrollView](https://github.com/sydsutton/FS.FluentUI/wiki/VirtualizerScrollView)
 > * VirtualizerScrollViewDynamic  
 > * [Tag / TagGroup](https://github.com/sydsutton/FS.FluentUI/wiki/Tag---TagGroup)
-> * InteractionTag 
+> * [InteractionTag ](https://github.com/sydsutton/FS.FluentUI/wiki/InteractionTag)
 > * Breadcrumb 
 > * Searchbox 
