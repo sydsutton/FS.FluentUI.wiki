@@ -42,7 +42,7 @@ let useStyles: unit -> Styles = Fui.makeStyles [
 [<ReactComponent>]
 let FluentProvider () =
     let styles = useStyles ()
-    let customTokens = { Theme.tokens with colorBrandStroke1 = "#780510"; colorBrandBackground2 = "#fa8072"; colorBrandForeground2 = "#780510" }
+    let customTokens = { tokens with colorBrandStroke1 = "#780510"; colorBrandBackground2 = "#fa8072"; colorBrandForeground2 = "#780510" }
 
     Fui.fluentProvider [
         fluentProvider.theme.customDarkTheme brandVariants
