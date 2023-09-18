@@ -64,6 +64,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Portal](https://github.com/sydsutton/FS.FluentUI/wiki/Portal)
 > * [Toolbar](https://github.com/sydsutton/FS.FluentUI/wiki/Toolbar)
 > * [Toast / useToastController (incomplete)](https://github.com/sydsutton/FS.FluentUI/wiki/Toast---useToastController)
+> * [Skeleton](https://github.com/sydsutton/FS.FluentUI/wiki/Skeleton)
 
 ### **Display and Status**
 
