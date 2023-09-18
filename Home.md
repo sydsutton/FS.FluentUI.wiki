@@ -71,7 +71,7 @@ None of these examples will be all-encompassing, so please check the official do
 
 ***
 > * [Avatar](https://github.com/sydsutton/FS.FluentUI/wiki/Avatar)
-> * [AvatarGroup](https://github.com/sydsutton/FS.FluentUI/wiki/AvatarGroup)
+> * [AvatarGroup / partitionAvatarGroupItems](https://github.com/sydsutton/FS.FluentUI/wiki/AvatarGroup---partitionAvatarGroupItems)
 > * [Badge](https://github.com/sydsutton/FS.FluentUI/wiki/Badge)
 > * [CounterBadge](https://github.com/sydsutton/FS.FluentUI/wiki/CounterBadge)
 > * [PresenceBadge](https://github.com/sydsutton/FS.FluentUI/wiki/PresenceBadge)
