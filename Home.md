@@ -38,6 +38,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [TextArea](https://github.com/sydsutton/FS.FluentUI/wiki/TextArea)
 > * [Switch](https://github.com/sydsutton/FS.FluentUI/wiki/Switch)
 > * [Icon](https://github.com/sydsutton/FS.FluentUI/wiki/Icon)
+> * [DatePicker (w/ TODO)](https://github.com/sydsutton/FS.FluentUI/wiki/DatePicker)
 
 ### **Lists, Grids, and Trees**
 
