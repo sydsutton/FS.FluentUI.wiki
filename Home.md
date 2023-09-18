@@ -37,6 +37,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [SpinButton](https://github.com/sydsutton/FS.FluentUI/wiki/SpinButton)
 > * [TextArea](https://github.com/sydsutton/FS.FluentUI/wiki/TextArea)
 > * [Switch](https://github.com/sydsutton/FS.FluentUI/wiki/Switch)
+> * [Icon](https://github.com/sydsutton/FS.FluentUI/wiki/Icon)
 
 ### **Lists, Grids, and Trees**
 
