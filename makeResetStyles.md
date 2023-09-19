@@ -1,5 +1,12 @@
 The `makeResetStyles` API works similarly to `makeStyles` and is used to generate styles as a single monolithic class to avoid the "CSS rules explosion" problem.
 
+When using single numeric values in makeStyles or makeResetStyles, specify the value's length.
+
+❌ `style.minWidth 200`
+
+✅ `style.minWidth (length.px 200)`
+
+
 ```fsharp
 let dialogClass = Fui.makeResetStyles [
     style.position.fixedRelativeToWindow
