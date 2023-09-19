@@ -42,7 +42,7 @@ Fui.fluentProvider [
 ```
 
 ```fsharp
-let customTokens = {| colorBrandStroke1 = "#780510"; colorBrandBackground2 = "#fa8072"; colorBrandForeground2 = "#780510" |} |> unbox<Tokens>
+let customTokens = { Theme.tokens with colorBrandStroke1 = "#780510"; colorBrandBackground2 = "#fa8072"; colorBrandForeground2 = "#780510" }
 
 Fui.fluentProvider [
     fluentProvider.theme customTokens
