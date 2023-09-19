@@ -8,7 +8,7 @@ When using single numeric values in makeStyles or makeResetStyles, specify the v
 
 ✅ `style.minWidth (length.px 200)`
 
-```sharp
+```fsharp
 open Feliz
 open FS.FluentUI
 
