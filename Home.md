@@ -91,6 +91,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [useFocusFinders](https://github.com/sydsutton/FS.FluentUI/wiki/useFocusFinders)
 > * useKeyboardNavAttribute
 > * [useModalAttributes](https://github.com/sydsutton/FS.FluentUI/wiki/useModalAttributes)
+> * [useId](https://github.com/sydsutton/FS.FluentUI/wiki/useId)
 
 ### **Preview Components (unstable)**
 
