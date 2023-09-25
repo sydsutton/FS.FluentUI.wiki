@@ -1,4 +1,4 @@
-When controlling selected DataGrid items, use a `Set`
+When controlling selected DataGrid items, use a `List` instead of a `Set`.
 
 ```fsharp
 type Column = { Columnkey: string; Label: string }
@@ -42,7 +42,7 @@ let items = [
 
 [<ReactComponent>]
 let DataGridTest () =
-    let selectedRows, setSelectedRows = React.useState (Set ["Thursday Presentation"])
+    let selectedRows, setSelectedRows = React.useState (["Thursday Presentation"])
     let sortState, setSortState = React.useState ({ sortColumn = (Some "file"); sortDirection = SortDirection.ascending })
 
     let columnSizingOptions = [
@@ -130,7 +130,7 @@ let DataGridTest () =
         dataGrid.resizableColumns true
         dataGrid.columnSizingOptions columnSizingOptions
         dataGrid.getRowId (fun (i: Item) -> i.File.Label)
-        dataGrid.onSelectionChange (fun (data: {| selectedItems: Set<string> |} -> setSelectedRows data.selectedItems)
+        dataGrid.onSelectionChange (fun (data: OnSelectionChangeData<string>) -> setSelectedRows data.selectedItems)
         dataGrid.children [
             Fui.dataGridHeader [
                 Fui.dataGridRow [
