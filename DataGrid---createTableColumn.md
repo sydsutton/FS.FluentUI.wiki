@@ -147,6 +147,9 @@ let DataGridTest () =
             Fui.dataGridBody [
                 dataGridBody.children (fun (trd: TableRowData<Item, int>) ->
                     Fui.dataGridRow [
+                        /// Removes the bottom border of the dataGridRow. Doing this keeps the height of the border but changes the color to transparent.
+                        /// *This is a custom property that is not in the Microsoft documentation.*
+                        dataGridRow.noBottomBorder
                         dataGridRow.key trd.rowId
                         dataGridRow.selectionCell [
                             tableSelectionCell.ariaLabel "Select row"
