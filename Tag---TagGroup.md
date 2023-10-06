@@ -3,8 +3,8 @@
 let TagTest () =
     let visibleTags, setVisibleTags = React.useState initialTags
     Fui.tagGroup [
-        tagGroup.onDismiss (fun data ->
-            setVisibleTags (visibleTags |> List.filter (fun t -> t.value <> data.dismissedTagValue))
+        tagGroup.onDismiss (fun (v: ValueProp<string>) ->
+            setVisibleTags (visibleTags |> List.filter (fun t -> t.value <> v.value))
         )
         tagGroup.ariaLabel "Dismiss example"
         tagGroup.children [
