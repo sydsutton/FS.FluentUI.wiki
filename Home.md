@@ -82,6 +82,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [ProgressBar](https://github.com/sydsutton/FS.FluentUI/wiki/ProgressBar)
 > * [Spinner](https://github.com/sydsutton/FS.FluentUI/wiki/Spinner)
 > * [Tag / TagGroup](https://github.com/sydsutton/FS.FluentUI/wiki/Tag---TagGroup)
+> * [InteractionTag ](https://github.com/sydsutton/FS.FluentUI/wiki/InteractionTag)
 > * [Text](https://github.com/sydsutton/FS.FluentUI/wiki/Text)
 > * [Tooltip](https://github.com/sydsutton/FS.FluentUI/wiki/Tooltip)
 
@@ -107,6 +108,5 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Virtualizer / useStaticVirtualizerMeasure](https://github.com/sydsutton/FS.FluentUI/wiki/Virtualizer---useStaticVirtualizerMeasure)
 > * [VirtualizerScrollView](https://github.com/sydsutton/FS.FluentUI/wiki/VirtualizerScrollView)
 > * VirtualizerScrollViewDynamic  
-> * [InteractionTag ](https://github.com/sydsutton/FS.FluentUI/wiki/InteractionTag)
 > * [Breadcrumb / partitionBreadcrumbItems](https://github.com/sydsutton/FS.FluentUI/wiki/Breadcrumb---partitionBreadcrumbItems) 
 > * [SearchBox](https://github.com/sydsutton/FS.FluentUI/wiki/SearchBox)
