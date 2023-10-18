@@ -1,13 +1,15 @@
-⚠️`useToastController` is incomplete. In the TS examples in the docs, `dispatchToast` is passed `DispatchToastOptions` as a second parameter, but for now, omit this parameter-- only pass a ReactElement to `dispatchToast` and apply the `DispatchToastOptions` to the `toaster`.⚠️
-
 ```fsharp
+
 [<ReactComponent>]
 let ToastTest() =
+    let unmounted, setUnmounted = React.useState true
+    let toastId = Fui.useId (Some "toast", None)
     let toasterId = Fui.useId (Some "toaster", None)
 
     let toastController = Fui.useToastController(Some toasterId)
 
     let notify = fun _ ->
+        setUnmounted false
         toastController.dispatchToast(
             Fui.toast [
                 toast.appearance.inverted
@@ -33,21 +35,40 @@ let ToastTest() =
                         ]
                     ]
                 ]
+            ], [
+                dispatchToastOptions.timeout -1
+                dispatchToastOptions.toastId toastId
+                dispatchToastOptions.intent.error
             ]
         )
+
+    let update = fun _ ->
+        toastController.updateToast [
+            updateToastOptions.timeout 2000
+            updateToastOptions.toastId toastId
+            updateToastOptions.content (
+                Fui.toast [
+                    Fui.toastTitle [
+                        toastTitle.text "This toast will close soon"
+                    ]
+                ]
+            )
+            updateToastOptions.intent.success
+        ]
 
     Fui.stack [
         stack.children [
             Fui.toaster [
                 toaster.toasterId toasterId
-                toaster.timeout 5000
-                toaster.intent.success
-                toaster.pauseOnHover true
-                toaster.limit 1
+                toaster.offset [
+                    toastOffset.horizontal 300
+                    toastOffset.vertical 400
+                ]
+                toaster.shortcuts { focus = fun d -> d.ctrlKey && d.key = "m" }
             ]
             Fui.button [
-                button.onClick (fun _ -> notify())
-                button.text "Open Toast"
+                button.onClick (fun _ -> if unmounted then notify() else update())
+                button.text (if unmounted then "Open Toast" else "Update toast")
             ]
         ]
     ]
