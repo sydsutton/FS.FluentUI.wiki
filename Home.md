@@ -16,6 +16,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [tokens](https://github.com/sydsutton/FS.FluentUI/wiki/tokens)
 > * [typographyStyles](https://github.com/sydsutton/FS.FluentUI/wiki/typographyStyles)
 > * [Themes](https://github.com/sydsutton/FS.FluentUI/wiki/Themes)
+> * [mergeClasses](https://github.com/sydsutton/FS.FluentUI/wiki/mergeClasses)
 
 ### **Buttons and Form Inputs**
 
