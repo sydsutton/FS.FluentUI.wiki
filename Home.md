@@ -39,7 +39,10 @@ None of these examples will be all-encompassing, so please check the official do
 > * [TextArea](https://github.com/sydsutton/FS.FluentUI/wiki/TextArea)
 > * [Switch](https://github.com/sydsutton/FS.FluentUI/wiki/Switch)
 > * [Icon](https://github.com/sydsutton/FS.FluentUI/wiki/Icon)
+
+### Compat Components
 > * [DatePicker (w/ TODO)](https://github.com/sydsutton/FS.FluentUI/wiki/DatePicker)
+> * [Calendar](https://github.com/sydsutton/FS.FluentUI/wiki/Calendar)
 
 ### **Lists, Grids, and Trees**
 
