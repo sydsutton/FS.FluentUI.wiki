@@ -43,7 +43,7 @@ let items = [
 [<ReactComponent>]
 let DataGridTest () =
     let selectedRows, setSelectedRows = React.useState (["Thursday Presentation"])
-    let sortState, setSortState = React.useState ({ sortColumn = (Some "file"); sortDirection = SortDirection.ascending })
+    let sortState, setSortState = React.useState ((Some "file", SortDirection.ascending))
     
     // These are custom column sizing properties that are not in Microsoft's documentation. 
     // Please see `tableColumnSizingOptions` properties or Microsoft's docs for more options.
