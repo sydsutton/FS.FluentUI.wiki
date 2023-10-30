@@ -4,7 +4,7 @@ let DialogTest() =
     let isOpen, setIsOpen = React.useState false
     Fui.dialog [
         dialog.open' isOpen
-        dialog.onOpenChange (fun (d: DialogOpenChangeData) -> setIsOpen d.``open``)
+        dialog.onOpenChange (fun (d: DialogOpenChangeData<MouseEvent>) -> setIsOpen d.``open``)
         dialog.children [
             Fui.dialogTrigger [
                 dialogTrigger.disableButtonEnhancement true
