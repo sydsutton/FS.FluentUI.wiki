@@ -9,7 +9,7 @@ let DrawerTest() =
             Fui.drawerOverlay [
                 drawerOverlay.modalType.nonModal
                 drawerOverlay.open' isOpen
-                drawerOverlay.onOpenChange (fun (_: KeyboardEvent) (data: DialogOpenChangeData) -> setIsOpen data.``open``)
+                drawerOverlay.onOpenChange (fun (data: DialogOpenChangeData<MouseEvent>) -> setIsOpen data.``open``)
                 drawerOverlay.children [
                     Fui.drawerHeader [
                         Fui.drawerHeaderTitle [
