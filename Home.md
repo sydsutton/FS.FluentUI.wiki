@@ -101,16 +101,19 @@ None of these examples will be all-encompassing, so please check the official do
 > * useKeyboardNavAttribute
 > * [useModalAttributes](https://github.com/sydsutton/FS.FluentUI/wiki/useModalAttributes)
 > * [useId](https://github.com/sydsutton/FS.FluentUI/wiki/useId)
-> * [useMotion](https://github.com/sydsutton/FS.FluentUI/wiki/useMotion)
 
-### **Preview Components (unstable)**
-
+### **Preview Components / Hooks**
 
 ***
 > * [Drawer](https://github.com/sydsutton/FS.FluentUI/wiki/Drawer)
-> * [Alert](https://github.com/sydsutton/FS.FluentUI/wiki/Alert)
 > * [Virtualizer / useStaticVirtualizerMeasure](https://github.com/sydsutton/FS.FluentUI/wiki/Virtualizer---useStaticVirtualizerMeasure)
 > * [VirtualizerScrollView](https://github.com/sydsutton/FS.FluentUI/wiki/VirtualizerScrollView)
 > * VirtualizerScrollViewDynamic  
 > * [Breadcrumb / partitionBreadcrumbItems](https://github.com/sydsutton/FS.FluentUI/wiki/Breadcrumb---partitionBreadcrumbItems) 
 > * [SearchBox](https://github.com/sydsutton/FS.FluentUI/wiki/SearchBox)
+> * [TimePicker](https://github.com/sydsutton/FS.FluentUI/wiki/TimePicker)
+> * [useMotion](https://github.com/sydsutton/FS.FluentUI/wiki/useMotion) 
+
+### **Deprecated**
+
+> * [Alert](https://github.com/sydsutton/FS.FluentUI/wiki/Alert)
