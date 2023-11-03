@@ -101,6 +101,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * useKeyboardNavAttribute
 > * [useModalAttributes](https://github.com/sydsutton/FS.FluentUI/wiki/useModalAttributes)
 > * [useId](https://github.com/sydsutton/FS.FluentUI/wiki/useId)
+> * [useMotion](https://github.com/sydsutton/FS.FluentUI/wiki/useMotion)
 
 ### **Preview Components (unstable)**
 
