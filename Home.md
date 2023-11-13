@@ -71,6 +71,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Toast / useToastController](https://github.com/sydsutton/FS.FluentUI/wiki/Toast---useToastController)
 > * [Skeleton](https://github.com/sydsutton/FS.FluentUI/wiki/Skeleton)
 > * [MessageBar / MessageBarGroup](https://github.com/sydsutton/FS.FluentUI/wiki/MessageBar)
+> * [Drawer](https://github.com/sydsutton/FS.FluentUI/wiki/Drawer)
 
 ### **Display and Status**
 
@@ -105,7 +106,6 @@ None of these examples will be all-encompassing, so please check the official do
 ### **Preview Components / Hooks**
 
 ***
-> * [Drawer](https://github.com/sydsutton/FS.FluentUI/wiki/Drawer)
 > * [Virtualizer / useStaticVirtualizerMeasure](https://github.com/sydsutton/FS.FluentUI/wiki/Virtualizer---useStaticVirtualizerMeasure)
 > * [VirtualizerScrollView](https://github.com/sydsutton/FS.FluentUI/wiki/VirtualizerScrollView)
 > * VirtualizerScrollViewDynamic  
