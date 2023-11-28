@@ -91,6 +91,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Tooltip](https://github.com/sydsutton/FS.FluentUI/wiki/Tooltip)
 > * [InfoLabel](https://github.com/sydsutton/FS.FluentUI/wiki/InfoLabel)
 > * [InfoButton](https://github.com/sydsutton/FS.FluentUI/wiki/InfoButton)
+> * [Breadcrumb / partitionBreadcrumbItems](https://github.com/sydsutton/FS.FluentUI/wiki/Breadcrumb---partitionBreadcrumbItems) 
 
 ### **Utilities**
 
@@ -109,7 +110,6 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Virtualizer / useStaticVirtualizerMeasure](https://github.com/sydsutton/FS.FluentUI/wiki/Virtualizer---useStaticVirtualizerMeasure)
 > * [VirtualizerScrollView](https://github.com/sydsutton/FS.FluentUI/wiki/VirtualizerScrollView)
 > * VirtualizerScrollViewDynamic  
-> * [Breadcrumb / partitionBreadcrumbItems](https://github.com/sydsutton/FS.FluentUI/wiki/Breadcrumb---partitionBreadcrumbItems) 
 > * [SearchBox](https://github.com/sydsutton/FS.FluentUI/wiki/SearchBox)
 > * [TimePicker](https://github.com/sydsutton/FS.FluentUI/wiki/TimePicker)
 > * [useMotion](https://github.com/sydsutton/FS.FluentUI/wiki/useMotion) 
