@@ -113,6 +113,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [SearchBox](https://github.com/sydsutton/FS.FluentUI/wiki/SearchBox)
 > * [TimePicker](https://github.com/sydsutton/FS.FluentUI/wiki/TimePicker)
 > * [useMotion](https://github.com/sydsutton/FS.FluentUI/wiki/useMotion) 
+> * [TeachingPopover](https://github.com/sydsutton/FS.FluentUI/wiki/TeachingPopover)
 
 ### **Deprecated**
 
