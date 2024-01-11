@@ -43,6 +43,7 @@ None of these examples will be all-encompassing, so please check the official do
 ### Compat Components
 > * [DatePicker (w/ TODO)](https://github.com/sydsutton/FS.FluentUI/wiki/DatePicker)
 > * [Calendar](https://github.com/sydsutton/FS.FluentUI/wiki/Calendar)
+> * [TimePicker](https://github.com/sydsutton/FS.FluentUI/wiki/TimePicker)
 
 ### **Lists, Grids, and Trees**
 
@@ -111,9 +112,9 @@ None of these examples will be all-encompassing, so please check the official do
 > * [VirtualizerScrollView](https://github.com/sydsutton/FS.FluentUI/wiki/VirtualizerScrollView)
 > * VirtualizerScrollViewDynamic  
 > * [SearchBox](https://github.com/sydsutton/FS.FluentUI/wiki/SearchBox)
-> * [TimePicker](https://github.com/sydsutton/FS.FluentUI/wiki/TimePicker)
 > * [useMotion](https://github.com/sydsutton/FS.FluentUI/wiki/useMotion) 
 > * [TeachingPopover](https://github.com/sydsutton/FS.FluentUI/wiki/TeachingPopover)
+> * [Rating](https://github.com/sydsutton/FS.FluentUI/wiki/Rating)
 
 ### **Deprecated**
 
