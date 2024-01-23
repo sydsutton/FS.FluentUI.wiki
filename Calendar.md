@@ -9,6 +9,10 @@ let CalendarTest () =
         calendar.highlightSelectedMonth true
         calendar.restrictedDates [ DateTime.Today; DateTime.Today.AddDays(1)]
         calendar.strings ({ Fui.defaultDatePickerStrings with goToToday = "Pick Me!"})
+        calendarDay.navigationIcons [
+            calendarNavigationIcons.downNavigation (Fui.icon.doubleSwipeDownFilled [])
+            calendarNavigationIcons.upNavigation (Fui.icon.doubleSwipeUpFilled [])
+        ]
         calendar.calendarDayProps [
             calendarDay.firstDayOfWeek.saturday
             calendarDay.getMarkedDays (fun sd _ -> [|
