@@ -1,12 +1,17 @@
+NOTE: When using `.fontSize`, `.fontWeight`, or `.lineHeight` with Feliz.style, use `.felizFontSize`, `.felizFontWeight`, and `.felizLineHeight` instead. These parse the stringed values into something Feliz.style can use. 
+
 ```fsharp
 Html.div [
-    prop.style [ style.height 200; style.width 200 ]
+    prop.style [ style.height 200; style.width 200; style.backgroundColor newTokens.colorBrandStroke1]
     prop.children [
         Fui.text [
             text.text "Typography Styles"
             text.style [
-                style.fontFamily Fui.typographyStyles.title2.fontFamily
-                style.fontWeight Fui.typographyStyles.body1Strong.fontWeight
+                style.fontSize typographyStyles.title1.felizFontSize
+                style.fontFamily typographyStyles.title1.fontFamily
+                style.color newTokens.colorBrandBackgroundHover
+                style.lineHeight typographyStyles.title1.felizLineHeight
+                style.fontWeight typographyStyles.title1.felizFontWeight
             ]
         ]
     ]
