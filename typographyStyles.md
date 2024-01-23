@@ -1,6 +1,10 @@
 NOTE: When using `.fontSize`, `.fontWeight`, or `.lineHeight` with Feliz.style, use `.felizFontSize`, `.felizFontWeight`, and `.felizLineHeight` instead. These parse the stringed values into something Feliz.style can use. 
 
 ```fsharp
+
+let newTokens = { Theme.tokens with colorBrandStroke1 = "#cbe82e" }
+let typographyStyles = Fui.typographyStyles
+
 Html.div [
     prop.style [ style.height 200; style.width 200; style.backgroundColor newTokens.colorBrandStroke1]
     prop.children [
