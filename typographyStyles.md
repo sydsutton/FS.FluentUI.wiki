@@ -1,5 +1,7 @@
 NOTE: When using `.fontSize`, `.fontWeight`, or `.lineHeight` with Feliz.style, use `.felizFontSize`, `.felizFontWeight`, and `.felizLineHeight` instead. These parse the stringed values into something Feliz.style can use. 
 
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/5d59114f-b275-4015-809d-213e7c1e5bb6)
+
 ```fsharp
 
 let newTokens = { Theme.tokens with colorBrandStroke1 = "#cbe82e" }
