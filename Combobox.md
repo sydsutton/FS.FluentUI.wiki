@@ -1,5 +1,7 @@
 NOTE: 'T in comboboxFilterConfig props must be a type or object that includes `children` and `value` properties. Using a type or object without these properties will cause `Fui.useComboboxFilter` to not filter correctly. `children` is the text/component that will appear for each option in the dropdown**, `value` is the text that will be used for the filtering based on user's input
 
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/c8da7604-b7ed-441e-96ed-afed02c7a73f)
+
 ```fsharp
 open FS.FluentUI.V8toV9
 
