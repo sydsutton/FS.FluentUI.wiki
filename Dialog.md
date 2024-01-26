@@ -1,3 +1,6 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/986f9172-8529-4c22-91a5-f6cd8e37de9e)
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/2b12322f-d9af-46df-88fc-949124c639db)
+
 ```fsharp
 [<ReactComponent>]
 let DialogTest() =
