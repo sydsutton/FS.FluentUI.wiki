@@ -6,6 +6,9 @@ You can use the `bundleIcon` method to bundle a filled and unfilled version of a
 
 In the following example, the icons are toggled depending on if the button isChecked. Some components will toggle between the two icons on-hover, on-click, or not at all. Please see Microsoft's documentation for more examples.
 
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/48f8a06b-82d7-4afc-99b0-5fc0f6811c08)
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/a3dc978c-1630-407a-9c97-94c8a5a83eb8)
+
 ```fsharp
 [<ReactComponent>]
 let ToggleButton () =
