@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/5099a48b-bb29-444d-96bc-d8cb58ffee26)
+
 ```fsharp
 type Styles = { useArrowNavigationGroup: string }
 
