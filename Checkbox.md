@@ -31,3 +31,4 @@ let Checkbox () =
         ]
     ]
 ```
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/2a4c8b6a-dec4-4932-ba6c-bfb9cfbec2b1)
