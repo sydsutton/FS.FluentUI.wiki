@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/5a2ccf28-4cbb-4859-8954-a0fe5e35521c)
+
 ```fsharp
 [<ReactComponent>]
 let ControlledToolbar () =
