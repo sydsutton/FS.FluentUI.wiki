@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/ca5aab46-bd03-47d0-9cf9-f47e7d536fb0)
+
 ```fsharp
 [<ReactComponent>]
 let VirtualizerTest() =
