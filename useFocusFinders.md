@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/41614193-9c7d-4962-a9e5-cab6398af1b7)
+
 ```fsharp
 [<ReactComponent>]
 let UseFocusFindersTest() =
