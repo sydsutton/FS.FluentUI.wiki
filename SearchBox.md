@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/ec71e9d1-6f7f-4eac-bee0-e0cdc4ff95da)
+
 ```fsharp
 [<ReactComponent>]
 let SearchBoxTest() =
