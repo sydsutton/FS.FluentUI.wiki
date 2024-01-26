@@ -2,6 +2,8 @@ Because a checkbox's checked state can either be `true`, `false`, or `mixed`, yo
 
 If you don't need to use `mixed`, boolean overloads are available.
 
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/2a4c8b6a-dec4-4932-ba6c-bfb9cfbec2b1)
+
 ```fsharp
 [<ReactComponent>]
 let Checkbox () =
@@ -31,4 +33,3 @@ let Checkbox () =
         ]
     ]
 ```
-![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/2a4c8b6a-dec4-4932-ba6c-bfb9cfbec2b1)
