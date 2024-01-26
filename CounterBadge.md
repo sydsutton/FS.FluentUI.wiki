@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/7edda95d-159e-4c82-bcab-970ba4c946ef)
+
 ```fsharp
 let counterBadges =
     Html.div [
