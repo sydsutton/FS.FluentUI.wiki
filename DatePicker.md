@@ -1,3 +1,4 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/758a1527-b905-4c9f-9f36-e91c26453b28)
 
 ```fsharp
 open FS.FluentUI.V8toV9
@@ -30,9 +31,33 @@ let DatePickerTest() =
         | "Saturday" -> datePicker.firstDayOfWeek.saturday
         | _ -> datePicker.firstDayOfWeek.sunday
 
+
     Fui.stack [
         stack.horizontal false
         stack.children [
+            Fui.label [
+                label.text "Select the first day of week"
+                label.id "label"
+            ]
+            Fui.dropdown [
+                dropdown.ariaLabelledBy "label"
+                dropdown.onOptionSelect (fun (_: MouseEvent) (d: OptionOnSelectData) ->
+                    match d.optionValue with
+                    | Some v -> setFirstDayOfWeek v
+                    | None -> ()
+                )
+                dropdown.defaultSelectedOptions [|firstDayOfWeek|]
+                dropdown.value firstDayOfWeek
+                dropdown.children (
+                    days |> List.map (fun d ->
+                        Fui.option [
+                            option.key d
+                            option.value d
+                            option.children d
+                        ]
+                    )
+                )
+            ]
             Fui.field [
                 field.label "Start Date"
                 field.required true
@@ -56,7 +81,7 @@ let DatePickerTest() =
                         datePicker.onValidationResult (fun d -> setError d.error)
                         datePicker.calendar [
                             calendar.dateRangeType.workWeek
-                            calendar.workWeekDays [| DayOfWeek.Monday; DayOfWeek.Tuesday; DayOfWeek.Wednesday; DayOfWeek.Thursday |]
+                            calendar.workWeekDays [ DayOfWeek.Monday; DayOfWeek.Tuesday; DayOfWeek.Wednesday; DayOfWeek.Thursday ]
                             calendar.isMonthPickerVisible false
                             calendar.strings ({
                                 Fui.defaultDatePickerStrings with
@@ -66,29 +91,6 @@ let DatePickerTest() =
                             )
                         ]
                     ]
-                )
-            ]
-            Fui.label [
-                label.text "Select the first day of week"
-                label.id "label"
-            ]
-            Fui.dropdown [
-                dropdown.ariaLabelledBy "label"
-                dropdown.onOptionSelect (fun (_: MouseEvent) (d: OptionOnSelectData) ->
-                    match d.optionValue with
-                    | Some v -> setFirstDayOfWeek v
-                    | None -> ()
-                )
-                dropdown.defaultSelectedOptions [|firstDayOfWeek|]
-                dropdown.value firstDayOfWeek
-                dropdown.children (
-                    days |> List.map (fun d ->
-                        Fui.option [
-                            option.key d
-                            option.value d
-                            option.children d
-                        ]
-                    )
                 )
             ]
         ]
