@@ -1,7 +1,6 @@
 When controlling selected DataGrid items, use a `List` instead of a `Set`.
 
-![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/321626a7-4855-47db-bf93-36d6391bab27)
-
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/c3e4603e-6f7f-4cc5-8e03-2f8bfe533e44)
 
 ```fsharp
 type Column = { Columnkey: string; Label: string }
@@ -45,7 +44,7 @@ let items = [
 
 [<ReactComponent>]
 let DataGridTest () =
-    let selectedRows, setSelectedRows = React.useState (["Thursday Presentation"])
+    let selectedRows, setSelectedRows = React.useState (["Thursday presentation"])
     let sortState, setSortState = React.useState ((Some "file", SortDirection.ascending))
 
     // These are custom column sizing properties that are not in Microsoft's documentation.
