@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/f4439357-1e63-4c21-b682-83a66941563a)
+
 ```fsharp 
 let mkTeachingPopoverBody (pageNum: int) = 
     Fui.teachingPopoverBody [
