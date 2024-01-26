@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/18cbdc90-d3d0-4997-9b4f-f9548083ec48)
+
 ```fsharp
     Fui.rating [
         rating.step.``0.5``
