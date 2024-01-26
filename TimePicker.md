@@ -1,3 +1,6 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/95501f28-5c00-4e9d-a09e-519f5e309f16)
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/0c7bade9-82be-4fba-a856-0335fd25639e)
+
 ```fsharp
 let getErrorMessage = function
     | Some TimePickerErrorType.``invalid-input`` -> "Time is invalid"
