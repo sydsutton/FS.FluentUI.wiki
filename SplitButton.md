@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/7590503e-a98b-42bd-abe4-922a1756434b)
+
 ```fsharp
 Fui.menu [
     Fui.menuTrigger [
@@ -25,4 +27,3 @@ Fui.menu [
     ]
 ]
 ```
-![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/7590503e-a98b-42bd-abe4-922a1756434b)
