@@ -2,6 +2,8 @@ Besides `Fui.text`, here's a list of other text components at our disposal, whic
 
 `body1`, `body1`, `body1Strong`, `body1Strong`, `body1Stronger`, `body1Stronger`, `body2` , `body2`, `caption1` , `caption1`, `caption1Strong`, `caption1Strong`, `caption1Stronger` , `caption1Stronger`, `caption2`, `caption2`, `caption2Strong`, `caption2Strong`, `display` , `display`, `largeTitle` , `largeTitle`, `subtitle1` , `subtitle1`, `subtitle2` , `subtitle2`, `subtitle2Stronger`, `subtitle2Stronger`, `title1` , `title1`, `title2`, `title2`, `title3`, `title3`
 
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/0d0cffcc-7c66-4b5f-922c-b2303e400191)
+
 ```fsharp
 let texts =
     Fui.stack [
