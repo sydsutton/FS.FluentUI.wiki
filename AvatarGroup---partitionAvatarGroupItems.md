@@ -1,6 +1,8 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/8734ec00-d8c0-418b-a423-878faff5fbec)
+
 ```fsharp
 let avatarGroup =
-    let names = [|
+    let names = [
         "Johnie McConnell"
         "Allan Munger"
         "Erik Nason"
@@ -12,7 +14,7 @@ let avatarGroup =
         "Kevin Sturgis"
         "Charlotte Waltson"
         "Elliot Woodward"
-    |]
+    ]
 
     let spreadPartition = Fui.partitionAvatarGroupItems [
         partitionAvatarGroupItemsOptions.items names
