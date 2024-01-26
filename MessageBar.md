@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/469dd14c-6975-4feb-b786-a0a9431e42d9)
+
 ```fsharp 
 [<ReactComponent>]
 let MessageBarTest() =
