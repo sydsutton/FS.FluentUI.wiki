@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/07527f7b-8e01-4ec7-b406-9b21cdd215ce)
+
 ```fsharp
 [<ReactComponent>]
 let TextAreaTest () =
