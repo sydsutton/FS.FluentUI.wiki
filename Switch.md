@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/f3a78650-1368-4742-b85b-ecdd72e82a46)
+
 ```fsharp
 [<ReactComponent>]
 let SwitchTest() =
