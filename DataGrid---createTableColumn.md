@@ -1,5 +1,8 @@
 When controlling selected DataGrid items, use a `List` instead of a `Set`.
 
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/321626a7-4855-47db-bf93-36d6391bab27)
+
+
 ```fsharp
 type Column = { Columnkey: string; Label: string }
 type Icon = { Label: string; Icon: ReactElement }
@@ -44,8 +47,8 @@ let items = [
 let DataGridTest () =
     let selectedRows, setSelectedRows = React.useState (["Thursday Presentation"])
     let sortState, setSortState = React.useState ((Some "file", SortDirection.ascending))
-    
-    // These are custom column sizing properties that are not in Microsoft's documentation. 
+
+    // These are custom column sizing properties that are not in Microsoft's documentation.
     // Please see `tableColumnSizingOptions` properties or Microsoft's docs for more options.
     let columnSizingOptions = [
         tableColumnSizingOptions.staticColumnWidth ("file", 200)
@@ -115,52 +118,57 @@ let DataGridTest () =
         ]
     ]
 
-    Fui.dataGrid [
-        dataGrid.items items
-        dataGrid.columns columns
-        dataGrid.sortable true
-        dataGrid.selectionAppearance.brand
-        dataGrid.selectionMode.multiselect
-        dataGrid.selectedItems selectedRows
-        dataGrid.sortState sortState
-        dataGrid.onSortChange (fun s -> setSortState s)
-        dataGrid.resizableColumns true
-        dataGrid.columnSizingOptions columnSizingOptions
-        dataGrid.getRowId (fun (i: Item) -> i.File.Label)
-        dataGrid.onSelectionChange (fun (data: OnSelectionChangeData<string>) -> setSelectedRows data.selectedItems)
-        dataGrid.children [
-            Fui.dataGridHeader [
-                Fui.dataGridRow [
-                    dataGridRow.selectionCell [
-                        tableSelectionCell.ariaLabel "Select all rows"
-                    ]
-                    dataGridRow.children (fun tcd _ ->
-                        Fui.dataGridHeaderCell [
-                            tcd.renderHeaderCell()
-                        ]
-                    )
-                ]
-            ]
-            Fui.dataGridBody [
-                dataGridBody.children (fun (trd: TableRowData<Item, int>) ->
-                    Fui.dataGridRow [
-                        /// Removes the bottom border of the dataGridRow. Doing this keeps the height of the border but changes the color to transparent.
-                        /// *This is a custom property that is not in the Microsoft documentation.*
-                        dataGridRow.noBottomBorder
-                        dataGridRow.key trd.rowId
-                        dataGridRow.selectionCell [
-                            tableSelectionCell.ariaLabel "Select row"
-                        ]
-                        dataGridRow.children (fun (tcd: TableColumnDefinition<Item, int>) _ ->
-                            Fui.dataGridCell [
-                                dataGridCell.key tcd.columnId
-                                dataGridCell.children [
-                                    tcd.renderCell(trd.item)
+    Html.div [
+        prop.style [ style.width 820 ]
+        prop.children [
+            Fui.dataGrid [
+                dataGrid.items items
+                dataGrid.columns columns
+                dataGrid.sortable true
+                dataGrid.selectionAppearance.brand
+                dataGrid.selectionMode.multiselect
+                dataGrid.selectedItems selectedRows
+                dataGrid.sortState sortState
+                dataGrid.onSortChange (fun s -> setSortState s)
+                dataGrid.resizableColumns true
+                dataGrid.columnSizingOptions columnSizingOptions
+                dataGrid.getRowId (fun (i: Item) -> i.File.Label)
+                dataGrid.onSelectionChange (fun (data: OnSelectionChangeData<string>) -> setSelectedRows data.selectedItems)
+                dataGrid.children [
+                    Fui.dataGridHeader [
+                        Fui.dataGridRow [
+                            dataGridRow.selectionCell [
+                                tableSelectionCell.ariaLabel "Select all rows"
+                            ]
+                            dataGridRow.children (fun tcd _ ->
+                                Fui.dataGridHeaderCell [
+                                    tcd.renderHeaderCell()
                                 ]
+                            )
+                        ]
+                    ]
+                    Fui.dataGridBody [
+                        dataGridBody.children (fun (trd: TableRowData<Item, int>) ->
+                            Fui.dataGridRow [
+                                /// Removes the bottom border of the dataGridRow. Doing this keeps the height of the border but changes the color to transparent.
+                                /// *This is a custom property that is not in the Microsoft documentation.*
+                                dataGridRow.noBottomBorder
+                                dataGridRow.key trd.rowId
+                                dataGridRow.selectionCell [
+                                    tableSelectionCell.ariaLabel "Select row"
+                                ]
+                                dataGridRow.children (fun (tcd: TableColumnDefinition<Item, int>) _ ->
+                                    Fui.dataGridCell [
+                                        dataGridCell.key tcd.columnId
+                                        dataGridCell.children [
+                                            tcd.renderCell(trd.item)
+                                        ]
+                                    ]
+                                )
                             ]
                         )
                     ]
-                )
+                ]
             ]
         ]
     ]
