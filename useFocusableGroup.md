@@ -7,6 +7,7 @@ open FS.FluentUI.V8toV9
 let UseFocusableGroupTest ()=
     let attributes = Fui.useFocusableGroup [
         useFocusableGroupOptions.tabBehavior.limitedTrapFocus
+        useFocusableGroupOptions.ignoreDefaultKeydown.enter true
     ]
 
     Fui.stack [
