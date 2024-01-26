@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/d9ff9d54-78d8-4e5c-83fc-a662d22c6954)
+
 ```fsharp
 [<ReactComponent>]
 let FlatTreeTest() =
