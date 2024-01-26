@@ -9,11 +9,11 @@ let DrawerTest() =
     let isOpen, setIsOpen = React.useState false
     Fui.stack [
         stack.children [
-            Fui.drawer [
-                drawer .modalType.nonModal
-                drawer .open' isOpen
-                drawer .onOpenChange (fun (data: DialogOpenChangeData<MouseEvent>) -> setIsOpen data.``open``)
-                drawer .children [
+            Fui.overlayDrawer [
+                overlayDrawer.modalType.nonModal
+                overlayDrawer.open' isOpen
+                overlayDrawer.onOpenChange (fun (data: DialogOpenChangeData<MouseEvent>) -> setIsOpen data.``open``)
+                overlayDrawer.children [
                     Fui.drawerHeader [
                         Fui.drawerHeaderTitle [
                             drawerHeaderTitle.action (
