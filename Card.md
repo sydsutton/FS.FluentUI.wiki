@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/1c0be09e-db06-4482-87b9-e9012fa4f0a3)
+
 ```fsharp
 [<ReactComponent>]
 let CardTest () =
