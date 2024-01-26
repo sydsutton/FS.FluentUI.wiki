@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/3efe4b64-f80b-4929-bd3e-4beae8a3a299)
+
 ```fsharp
 let simpleTreeTest =
     Html.div [
@@ -45,9 +47,10 @@ let simpleTreeTest =
 
         Fui.tree [
             tree.ariaLabel "Persona Layout"
-            tree.defaultOpenItems []
+            tree.defaultOpenItems ["subtree-2"]
             tree.children [
                 Fui.treeItem [
+                    treeItem.value "subtree-2"
                     treeItem.itemType.branch
                     treeItem.children [
                         Fui.treeItemPersonaLayout  [
