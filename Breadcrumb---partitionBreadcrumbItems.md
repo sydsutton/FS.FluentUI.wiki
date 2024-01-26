@@ -1,5 +1,7 @@
 ⚠️ Although there are all of the `breadcrumb` components accessible, the overflow property in this example does not work as expected yet. Under construction.⚠️
 
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/af0e51c5-234d-45f6-865c-69e9f439311a)
+
 ```fsharp
 type Styles = { breadcrumb: string }
 
