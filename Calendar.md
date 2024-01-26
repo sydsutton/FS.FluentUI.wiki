@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/d27a1e92-038f-4ca5-929e-c01bf808d11e)
+
 ```fsharp 
 [<ReactComponent>]
 let CalendarTest () =
@@ -9,10 +11,6 @@ let CalendarTest () =
         calendar.highlightSelectedMonth true
         calendar.restrictedDates [ DateTime.Today; DateTime.Today.AddDays(1)]
         calendar.strings ({ Fui.defaultDatePickerStrings with goToToday = "Pick Me!"})
-        calendarDay.navigationIcons [
-            calendarNavigationIcons.downNavigation (Fui.icon.doubleSwipeDownFilled [])
-            calendarNavigationIcons.upNavigation (Fui.icon.doubleSwipeUpFilled [])
-        ]
         calendar.calendarDayProps [
             calendarDay.firstDayOfWeek.saturday
             calendarDay.getMarkedDays (fun sd _ -> [|
@@ -20,6 +18,10 @@ let CalendarTest () =
                     Fui.addDays(sd, 4)
                 |]
             )
+            calendarDay.navigationIcons [
+                calendarNavigationIcons.downNavigation (Fui.icon.triangleUpFilled [])
+                calendarNavigationIcons.upNavigation (Fui.icon.triangleDownFilled [])
+            ]
             calendarDay.customDayCellRef (fun element dt classNames ->
                 match element with
                 | Some el ->
@@ -33,5 +35,6 @@ let CalendarTest () =
             )
         ]
     ]
+
 
 ```
