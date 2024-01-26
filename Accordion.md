@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/506af811-fb3a-4e1b-91e6-8123e926268b)
+
 ```fsharp
 
 [<ReactComponent>]
