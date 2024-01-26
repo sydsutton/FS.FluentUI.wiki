@@ -1,11 +1,12 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/bb81d865-18c5-4ff8-a96c-43d69171c449)
+
 ```fsharp
 open FS.FluentUI.V8toV9
 
 [<ReactComponent>]
 let SpinButtonTest() =
     let id = Fui.useId(None, None)
-    let value, setValue = React.useState(Some 0)
-    let displayValue, setDisplayValue = React.useState("$0")
+    let value, setValue = React.useState(0)
     Fui.stack [
         stack.horizontal true
         stack.children [
@@ -15,7 +16,6 @@ let SpinButtonTest() =
             ]
             Fui.spinButton [
                 spinButton.value value
-                spinButton.displayValue displayValue
                 spinButton.appearance.underline
                 spinButton.incrementButton  [
                     button.icon (Fui.icon.arrowUpFilled [])
@@ -29,12 +29,13 @@ let SpinButtonTest() =
                 spinButton.step 9
                 spinButton.onChange (fun (d: SpinButtonOnChangeData) ->
                     match d.value with
-                    | None ->
-                        setValue None
-                        setDisplayValue "null"
                     | Some v ->
-                        setValue (Some v)
-                        setDisplayValue $"{v}"
+                        if v % 9 = 0 then
+                            setValue v
+                    | None ->
+                        if d.displayValue.ToCharArray() |> Array.forall Char.IsDigit then
+                            if (d.displayValue |> int) % 9 = 0 then
+                                (d.displayValue |> int) |> setValue
                 )
             ]
         ]
