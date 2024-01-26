@@ -6,7 +6,6 @@ Fui.menu [
             Fui.splitButton [
                 splitButton.menuButton p
                 splitButton.primaryActionButton [
-                    button.className styles.splitButton
                     button.size.small
                     button.text "Primary action button"
                 ]
@@ -26,3 +25,4 @@ Fui.menu [
     ]
 ]
 ```
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/7590503e-a98b-42bd-abe4-922a1756434b)
