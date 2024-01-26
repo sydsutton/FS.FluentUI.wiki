@@ -1,4 +1,8 @@
 Other `Overflow` hooks not in this example but are accessible: `useIsOverflowGroupVisible`, `useOverflowCount`
+
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/ef2fee03-89ea-4001-8699-f575b5ce91d4)
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/54e7a830-a472-48b3-a4fe-4b23541d67d4)
+
 ```fsharp
 type Styles = { overflow: string }
 
