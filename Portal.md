@@ -1,3 +1,5 @@
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/498b0aed-00ec-4c2c-81ad-55977dfa0ff8)
+
 ```fsharp
 type Styles = { portalContainer: string; portal: string }
 
