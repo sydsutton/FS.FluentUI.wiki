@@ -16,12 +16,7 @@ let Accordion () =
         accordion.collapsible true
         accordion.openItems openItems
         accordion.defaultOpenItems openItems
-        accordion.onToggle (fun (i: ValueProp<int>) ->
-            if openItems |> List.contains i.value then
-                setOpenItems (openItems |> List.except [i.value])
-            else
-            setOpenItems (openItems |> List.append [i.value])
-        )
+        accordion.onToggle (fun (i: AccordionToggleData<int>) -> setOpenItems (i.openItems |> Array.toList))
         accordion.multiple true
         accordion.children [
             Fui.accordionItem [
