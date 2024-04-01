@@ -93,6 +93,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [InfoLabel](https://github.com/sydsutton/FS.FluentUI/wiki/InfoLabel)
 > * [InfoButton](https://github.com/sydsutton/FS.FluentUI/wiki/InfoButton)
 > * [Breadcrumb / partitionBreadcrumbItems](https://github.com/sydsutton/FS.FluentUI/wiki/Breadcrumb---partitionBreadcrumbItems) 
+> * [Rating / RatingDisplay](https://github.com/sydsutton/FS.FluentUI/wiki/Rating)
 
 ### **Utilities**
 
@@ -114,7 +115,6 @@ None of these examples will be all-encompassing, so please check the official do
 > * [SearchBox](https://github.com/sydsutton/FS.FluentUI/wiki/SearchBox)
 > * [useMotion](https://github.com/sydsutton/FS.FluentUI/wiki/useMotion) 
 > * [TeachingPopover](https://github.com/sydsutton/FS.FluentUI/wiki/TeachingPopover)
-> * [Rating](https://github.com/sydsutton/FS.FluentUI/wiki/Rating)
 
 ### **Deprecated**
 
