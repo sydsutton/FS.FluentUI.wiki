@@ -39,6 +39,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [TextArea](https://github.com/sydsutton/FS.FluentUI/wiki/TextArea)
 > * [Switch](https://github.com/sydsutton/FS.FluentUI/wiki/Switch)
 > * [Icon](https://github.com/sydsutton/FS.FluentUI/wiki/Icon)
+> * [SearchBox](https://github.com/sydsutton/FS.FluentUI/wiki/SearchBox)
 
 ### Compat Components
 > * [DatePicker (w/ TODO)](https://github.com/sydsutton/FS.FluentUI/wiki/DatePicker)
@@ -73,6 +74,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Skeleton](https://github.com/sydsutton/FS.FluentUI/wiki/Skeleton)
 > * [MessageBar / MessageBarGroup](https://github.com/sydsutton/FS.FluentUI/wiki/MessageBar)
 > * [Drawer](https://github.com/sydsutton/FS.FluentUI/wiki/Drawer)
+> * [TeachingPopover](https://github.com/sydsutton/FS.FluentUI/wiki/TeachingPopover)
 
 ### **Display and Status**
 
@@ -112,9 +114,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Virtualizer / useStaticVirtualizerMeasure](https://github.com/sydsutton/FS.FluentUI/wiki/Virtualizer---useStaticVirtualizerMeasure)
 > * [VirtualizerScrollView](https://github.com/sydsutton/FS.FluentUI/wiki/VirtualizerScrollView)
 > * VirtualizerScrollViewDynamic  
-> * [SearchBox](https://github.com/sydsutton/FS.FluentUI/wiki/SearchBox)
 > * [useMotion](https://github.com/sydsutton/FS.FluentUI/wiki/useMotion) 
-> * [TeachingPopover](https://github.com/sydsutton/FS.FluentUI/wiki/TeachingPopover)
 
 ### **Deprecated**
 
