@@ -1,4 +1,4 @@
-![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/f4439357-1e63-4c21-b682-83a66941563a)
+![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/b6bf0c9c-df72-4837-8775-09541dff059d)
 
 ```fsharp 
 let teachingPopoverTest =
