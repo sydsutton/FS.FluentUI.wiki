@@ -8,7 +8,7 @@ type Styles = {
     redText: string
 }
 
-let useStyles: unit -> Styles = Fui.makeStyles [
+let useStyles = Fui.makeStyles<Styles> [
     "backgroundColor", [
         style.backgroundColor "red"
     ]
