@@ -23,7 +23,7 @@ let brandVariants = {
 let tokens = Theme.tokens
 
 type Styles = { example: string; text: string }
-let useStyles: unit -> Styles = Fui.makeStyles [
+let useStyles = Fui.makeStyles<Styles> [
     "example", [
         style.backgroundColor tokens.colorBrandBackground2
         style.color tokens.colorBrandForeground2
