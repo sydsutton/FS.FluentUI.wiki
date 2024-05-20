@@ -40,6 +40,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Switch](https://github.com/sydsutton/FS.FluentUI/wiki/Switch)
 > * [Icon](https://github.com/sydsutton/FS.FluentUI/wiki/Icon)
 > * [SearchBox](https://github.com/sydsutton/FS.FluentUI/wiki/SearchBox)
+> * [SwatchPicker / renderSwatchPickerGrid](https://github.com/sydsutton/FS.FluentUI/wiki/SwatchPicker)
 
 ### Compat Components
 > * [DatePicker (w/ TODO)](https://github.com/sydsutton/FS.FluentUI/wiki/DatePicker)
