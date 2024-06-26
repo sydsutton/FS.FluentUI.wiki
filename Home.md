@@ -111,6 +111,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [useModalAttributes](https://github.com/sydsutton/FS.FluentUI/wiki/useModalAttributes)
 > * [useId](https://github.com/sydsutton/FS.FluentUI/wiki/useId)
 > * [createPresenceComponent](https://github.com/sydsutton/FS.FluentUI/wiki/createPresenceComponent)
+> * [createMotionComponent](https://github.com/sydsutton/FS.FluentUI/wiki/createMotionComponent)
 ### **Preview Components / Hooks**
 
 ***
