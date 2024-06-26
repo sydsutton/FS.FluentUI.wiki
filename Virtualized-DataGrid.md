@@ -1,4 +1,4 @@
-![image](https://github.com/sydsutton/FS.FluentUI/assets/83406605/111816d9-843b-4ff6-ad96-e9a21744f69a)
+![2024-06-2611-21-21-ezgif com-video-to-gif-converter](https://github.com/sydsutton/FS.FluentUI/assets/83406605/e1821d74-f79e-4a93-a5a6-ad993f5bbaf9)
 
 ```fsharp
 
@@ -160,6 +160,7 @@ let DataGridTest () =
             Fui.virtualized.dataGridBody [
                 dataGridBody.itemSize 50
                 dataGridBody.height 400
+                dataGridBody.width 900
                 dataGridBody.children (fun trd style index ->
                     RenderRow trd style index
                 )
