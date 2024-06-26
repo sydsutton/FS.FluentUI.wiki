@@ -1,3 +1,12 @@
+This example renders 2,000 rows. 
+Properties that are mandatory for a virtualized Data Grid: 
+1. `dataGridBody.height` (The height of the virtualized container.)
+2. `dataGridBody.itemSize` (The size of each row.)
+3. `dataGridBody.children (fun (trd: TableRowData<'T, 'TKeyType>) (style: obj) (index: int) -> ...)` (Children render function for rows.)
+4. `dataGridRow.style` (taking the obj styling passed to it)
+
+`Fui.virtualized.dataGridRow` also needs to be a ReactComponent that takes the props passed to it from `dataGridBody.children`
+
 ![2024-06-2611-21-21-ezgif com-video-to-gif-converter](https://github.com/sydsutton/FS.FluentUI/assets/83406605/e1821d74-f79e-4a93-a5a6-ad993f5bbaf9)
 
 ```fsharp
