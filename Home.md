@@ -52,6 +52,7 @@ None of these examples will be all-encompassing, so please check the official do
 
 ***
 > * [DataGrid / createTableColumn](https://github.com/sydsutton/FS.FluentUI/wiki/DataGrid---createTableColumn)
+> * [Virtualized DataGrid](https://github.com/sydsutton/FS.FluentUI/wiki/Virtualized-DataGrid)
 > * [Table](https://github.com/sydsutton/FS.FluentUI/wiki/Table)
 > * [Tree](https://github.com/sydsutton/FS.FluentUI/wiki/Tree)
 > * [FlatTree / useHeadlessFlatTree_unstable](https://github.com/sydsutton/FS.FluentUI/wiki/FlatTree---useHeadlessFlatTree_unstable)
