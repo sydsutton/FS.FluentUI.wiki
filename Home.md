@@ -78,6 +78,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [MessageBar / MessageBarGroup](https://github.com/sydsutton/FS.FluentUI/wiki/MessageBar)
 > * [Drawer](https://github.com/sydsutton/FS.FluentUI/wiki/Drawer)
 > * [TeachingPopover](https://github.com/sydsutton/FS.FluentUI/wiki/TeachingPopover)
+> * [Carousel](https://github.com/sydsutton/FS.FluentUI/wiki/Carousel)
 
 ### **Display and Status**
 
