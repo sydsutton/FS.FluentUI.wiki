@@ -67,30 +67,59 @@ let OverflowMenu itemIds =
         ]
     ]
 
+type ItemVisibility = {
+    ``0``: bool
+    ``1``: bool
+    ``2``: bool
+    ``3``: bool
+    ``4``: bool
+    ``5``: bool
+    ``6``: bool
+    ``7``: bool
+}
+
+type GroupVisibility = {
+    ``0``: OverflowGroupState
+    ``1``: OverflowGroupState
+    ``2``: OverflowGroupState
+    ``3``: OverflowGroupState
+    ``4``: OverflowGroupState
+    ``5``: OverflowGroupState
+    ``6``: OverflowGroupState
+    ``7``: OverflowGroupState
+}
+
 [<ReactComponent>]
 let Overflow ()=
     let itemIds = [ "0"; "1"; "2"; "3"; "4"; "5"; "6"; "7"]
+    let overflowState, setOverflowState = React.useState (None)
     let styles = useStyles()
 
-    Fui.overflow [
-        overflow.children (
-            Html.div [
-                prop.className styles.overflow
-                prop.children [
-                    yield! itemIds |> List.map (fun i ->
-                        Fui.overflowItem [
-                            overflowItem.key i
-                            overflowItem.id i
-                            overflowItem.children (
-                                Fui.button [
-                                    button.text $"Item {i}"
+    Html.div [
+        prop.children [
+            Fui.overflow [
+                overflow.onOverflowChange<ItemVisibility, GroupVisibility> (fun data -> setOverflowState (Some data.itemVisibility))
+                overflow.children (
+                    Html.div [
+                        prop.className styles.overflow
+                        prop.children [
+                            yield! itemIds |> List.map (fun i ->
+                                Fui.overflowItem [
+                                    overflowItem.key i
+                                    overflowItem.id i
+                                    overflowItem.children (
+                                        Fui.button [
+                                            button.text $"Item {i}"
+                                        ]
+                                    )
                                 ]
                             )
+                            yield OverflowMenu itemIds
                         ]
-                    )
-                    yield OverflowMenu itemIds
-                ]
+                    ]
+                )
             ]
-        )
+
+        ]
     ]
 ```
