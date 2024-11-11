@@ -3,7 +3,7 @@
 
 ```fsharp
 
-let useCarouselClasses = Fui.makeStyles<{| slider: string; card: string; image: string |}> [
+let useCarouselClasses = Fui.makeStyles<{| slider: string; card: string; image: string; viewport: string |}> [
     "slider", [
         style.marginBottom (length.px 72)
         style.width (length.px 500)
@@ -19,6 +19,9 @@ let useCarouselClasses = Fui.makeStyles<{| slider: string; card: string; image: 
     "image", [
         style.alignSelf.center
         style.width (length.percent 100)
+    ]
+    "viewport", [
+        style.marginBottom (length.px 72)
     ]
 ]
 
@@ -59,23 +62,28 @@ let CarouselTest() =
         carousel.align.center
         carousel.announcement (fun index totalSlides slideGroupList -> $"Carousel {index + 1} of {totalSlides}")
         carousel.children [
-            Fui.carouselSlider [
-                carouselSlider.className classes.slider
-                carouselSlider.children [
-                    yield! images |> List.mapi (fun index img ->
-                        Fui.carouselCard [
-                            carouselCard.key img.url
-                            carouselCard.className classes.card
-                            carouselCard.ariaLabel $"{index + 1} of {images.Length}"
-                            carouselCard.children [
-                                Fui.image [
-                                    image.className classes.image
-                                    image.src img.url
-                                    image.role "presentation"
+            Fui.carouselViewport [
+                carouselViewport.className classes.viewport
+                carouselViewport.children [
+                    Fui.carouselSlider [
+                        carouselSlider.className classes.slider
+                        carouselSlider.children [
+                            yield! images |> List.mapi (fun index img ->
+                                Fui.carouselCard [
+                                    carouselCard.key img.url
+                                    carouselCard.className classes.card
+                                    carouselCard.ariaLabel $"{index + 1} of {images.Length}"
+                                    carouselCard.children [
+                                        Fui.image [
+                                            image.className classes.image
+                                            image.src img.url
+                                            image.role "presentation"
+                                        ]
+                                    ]
                                 ]
-                            ]
+                            )
                         ]
-                    )
+                    ]
                 ]
             ]
 
