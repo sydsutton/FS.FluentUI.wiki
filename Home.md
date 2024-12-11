@@ -119,6 +119,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Virtualizer / useStaticVirtualizerMeasure](https://github.com/sydsutton/FS.FluentUI/wiki/Virtualizer---useStaticVirtualizerMeasure)
 > * [VirtualizerScrollView](https://github.com/sydsutton/FS.FluentUI/wiki/VirtualizerScrollView)
 > * VirtualizerScrollViewDynamic  
+> * [Nav](https://github.com/sydsutton/FS.FluentUI/wiki/Nav-(unstable))
 
 ### **Deprecated**
 
