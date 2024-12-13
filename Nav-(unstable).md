@@ -59,7 +59,7 @@ let NavTest () =
                     Fui.navDrawerHeader [ renderHamburderWithTooltip () ]
                     Fui.navDrawerBody [
                         Fui.appItem [
-                            appItem.icon (Fui.icon.personCircleRegular [icon.size.``28``])
+                            appItem.icon (Fui.icon.personCircleRegular [icon.size.``20``])
                             appItem.as'.a
                             appItem.href ""
                             appItem.children [
@@ -68,7 +68,7 @@ let NavTest () =
                         ]
                         Fui.navItem [
                             navItem.href ""
-                            navItem.icon (Dashboard [icon.size.``28``])
+                            navItem.icon (Dashboard [icon.size.``20``])
                             navItem.value "1"
                             navItem.children [
                                 Html.text "Dashboard"
@@ -76,7 +76,7 @@ let NavTest () =
                         ]
                         Fui.navItem [
                             navItem.href ""
-                            navItem.icon (Announcements [icon.size.``28``])
+                            navItem.icon (Announcements [icon.size.``20``])
                             navItem.value "2"
                             navItem.children [
                                 Html.text "Announcements"
@@ -84,7 +84,7 @@ let NavTest () =
                         ]
                         Fui.navItem [
                             navItem.href ""
-                            navItem.icon (EmployeeSpotlight [icon.size.``28``])
+                            navItem.icon (EmployeeSpotlight [icon.size.``20``])
                             navItem.value "3"
                             navItem.children [
                                 Html.text "Employee Spotlight"
@@ -92,7 +92,7 @@ let NavTest () =
                         ]
                         Fui.navItem [
                             navItem.href ""
-                            navItem.icon (Search [icon.size.``28``])
+                            navItem.icon (Search [icon.size.``20``])
                             navItem.value "4"
                             navItem.children [
                                 Html.text "Profile Search"
@@ -100,7 +100,7 @@ let NavTest () =
                         ]
                         Fui.navItem [
                             navItem.href ""
-                            navItem.icon (PerformanceReviews [icon.size.``28``])
+                            navItem.icon (PerformanceReviews [icon.size.``20``])
                             navItem.value "5"
                             navItem.children [
                                 Html.text "Performance Reviews"
@@ -113,7 +113,7 @@ let NavTest () =
                             navCategory.value "6"
                             navCategory.children [
                                 Fui.navCategoryItem [
-                                    navCategoryItem.icon (JobPostings [icon.size.``28``])
+                                    navCategoryItem.icon (JobPostings [icon.size.``20``])
                                     navCategoryItem.text "Job Postings"
                                 ]
                                 Fui.navSubItemGroup [
@@ -131,7 +131,7 @@ let NavTest () =
                             ]
                         ]
                         Fui.navItem [
-                            navItem.icon (Interviews [icon.size.``28``])
+                            navItem.icon (Interviews [icon.size.``20``])
                             navItem.value "9"
                             navItem.text "Interviews"
                         ]
@@ -139,7 +139,7 @@ let NavTest () =
                             navSectionHeader.text "Benefits"
                         ]
                         Fui.navItem [
-                            navItem.icon (HealthPlans [icon.size.``28``])
+                            navItem.icon (HealthPlans [icon.size.``20``])
                             navItem.value "10"
                             navItem.text "Health Plans"
                         ]
@@ -147,7 +147,7 @@ let NavTest () =
                             navCategory.value "11"
                             navCategory.children [
                                 Fui.navCategoryItem [
-                                    navCategoryItem.icon (Person [icon.size.``28``])
+                                    navCategoryItem.icon (Person [icon.size.``20``])
                                     navCategoryItem.value "12"
                                     navCategoryItem.text "Retirement"
                                 ]
@@ -171,7 +171,7 @@ let NavTest () =
                             navSectionHeader.text "Learning"
                         ]
                         Fui.navItem [
-                            navItem.icon (TrainingPrograms [icon.size.``28``])
+                            navItem.icon (TrainingPrograms [icon.size.``20``])
                             navItem.value "15"
                             navItem.text "Training Programs"
                         ]
@@ -179,7 +179,7 @@ let NavTest () =
                             navCategory.value "16"
                             navCategory.children [
                                 Fui.navCategoryItem [
-                                    navCategoryItem.icon (CareerDevelopment [icon.size.``28``])
+                                    navCategoryItem.icon (CareerDevelopment [icon.size.``20``])
                                     navCategoryItem.text "Career Development"
                                 ]
                                 Fui.navSubItemGroup [
@@ -199,13 +199,13 @@ let NavTest () =
                         Fui.navDivider []
                         Fui.navItem [
                             navItem.target "_blank"
-                            navItem.icon (Analytics [icon.size.``28``])
+                            navItem.icon (Analytics [icon.size.``20``])
                             navItem.value "19"
                             navItem.text "Workforce Data"
                         ]
                         Fui.navItem [
                             navItem.href ""
-                            navItem.icon (Reports [icon.size.``28``])
+                            navItem.icon (Reports [icon.size.``20``])
                             navItem.value "20"
                             navItem.text "Reports"
                         ]
