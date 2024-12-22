@@ -2,7 +2,7 @@ You can use the `bundleIcon` method to bundle a filled and unfilled version of a
 
 ❌ `let AddIcon = Fui.bundleIcon(Fui.icon.addCircleFilled [], Fui.icon.addCircleRegular [])`
 
-✅ `let AddIcon = Fui.bundleIcon(bundleIcon.addCircleFilled, bundleIcon.addCircleRegular)`
+✅ `let AddIcon = Fui.bundleIcon bundleIcons.addCircle`
 
 In the following example, the icons are toggled depending on if the button isChecked. Some components will toggle between the two icons on-hover, on-click, or not at all. Please see Microsoft's documentation for more examples.
 
@@ -14,7 +14,7 @@ In the following example, the icons are toggled depending on if the button isChe
 let ToggleButton () =
     let isChecked, setIsChecked = React.useState true
 
-    let CheckedIcon = Fui.bundleIcon(bundleIcon.checkbox1Filled, bundleIcon.checkbox1Regular)
+    let CheckedIcon = Fui.bundleIcon bundleIcons.checkbox1
 
     Fui.toggleButton [
         toggleButton.icon (CheckedIcon [ icon.style [ style.color.green ] ])
