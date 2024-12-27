@@ -32,7 +32,7 @@ let customBundleIcons = { Filled = bundleIcons.airplaneTakeOff.Filled; Regular =
 Fui.bundleIcon customBundleIcons
 ```
 
-You can also import icons by name in order to use them with `bundleIcon`. This was created because, as it currently stands, there are roughly 50 icons that don't have `Filled` or `Regular` counterparts and therefore were removed from the list of `bundleIcons`. You can also use this to import an Icon that **_is_** in the TS docs but _**is not yet**_ in FS.FluentUI.
+You can also import icons by name in order to use them with `bundleIcon`. This was created because, as it currently stands, there are roughly 50 icons that don't have `Filled` or `Regular` counterparts and therefore were removed from the list of `bundleIcons`. You can also use this to import an Icon that **_is_** in the TS docs but _**is not yet**_ in FS.FluentUI, so long as you're using the newest version of @fluentui/react-components.
 
 Please see <link>https://react.fluentui.dev/?path=/docs/icons-catalog--docs</link> for all FluentUI icons.<br/>
 ***WARNING**: Mispelling the iconName or passing an iconName that doesn't exist in the library will cause a runtime error.*
