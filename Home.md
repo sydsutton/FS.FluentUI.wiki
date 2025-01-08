@@ -114,6 +114,8 @@ None of these examples will be all-encompassing, so please check the official do
 > * [useId](https://github.com/sydsutton/FS.FluentUI/wiki/useId)
 > * [createPresenceComponent](https://github.com/sydsutton/FS.FluentUI/wiki/createPresenceComponent)
 > * [createMotionComponent](https://github.com/sydsutton/FS.FluentUI/wiki/createMotionComponent)
+> * [useRestoreFocusSource / useRestoreFocusTarget](https://github.com/sydsutton/FS.FluentUI/wiki/useRestoreFocusSource---useRestoreFocusTarget)
+
 ### **Preview Components / Hooks**
 
 ***
