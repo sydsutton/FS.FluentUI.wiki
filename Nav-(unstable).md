@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/a8d4c5ea-9952-40f9-ba70-d537213f1c39)
+![image](https://github.com/user-attachments/assets/25087fc6-be86-4757-9965-8b4dd07975d5)
 
 ```fsharp
 let navStyles = Fui.makeStyles<{| root: string; content: string; field: string |}> [
@@ -55,6 +55,8 @@ let NavTest () =
                 navDrawer.open' isOpen
                 navDrawer.type'.inline'
                 navDrawer.multiple true
+                navDrawer.density.small
+                navDrawer.size.medium
                 navDrawer.children [
                     Fui.navDrawerHeader [ renderHamburderWithTooltip () ]
                     Fui.navDrawerBody [
