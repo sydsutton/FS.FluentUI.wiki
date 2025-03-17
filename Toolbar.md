@@ -5,9 +5,9 @@
 let ControlledToolbar () =
     let checkedValues, setCheckedValues = React.useState [ "alert", [| "on"; "off" |]]
 
-    let AlertIcon = Fui.bundleIcon(bundleIcon.alertFilled, bundleIcon.alertRegular)
-    let AlertOnIcon = Fui.bundleIcon(bundleIcon.alertOnFilled, bundleIcon.alertOnRegular)
-    let AlertOffIcon = Fui.bundleIcon(bundleIcon.alertOffFilled, bundleIcon.alertOffRegular)
+    let AlertIcon = Fui.bundleIcon bundleIcons.alert
+    let AlertOnIcon = Fui.bundleIcon bundleIcons.alertOn
+    let AlertOffIcon = Fui.bundleIcon bundleIcons.alertOff
 
     Fui.toolbar [
         toolbar.checkedValues checkedValues
