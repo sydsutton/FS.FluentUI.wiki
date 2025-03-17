@@ -16,19 +16,19 @@ let navStyles = Fui.makeStyles<{| root: string; content: string; field: string |
     ]
 ]
 
-let Person = Fui.bundleIcon(bundleIcon.personFilled, bundleIcon.personRegular)
-let Dashboard = Fui.bundleIcon(bundleIcon.boardFilled, bundleIcon.boardRegular)
-let Announcements = Fui.bundleIcon(bundleIcon.megaphoneLoudFilled, bundleIcon.megaphoneLoudRegular)
-let EmployeeSpotlight = Fui.bundleIcon(bundleIcon.personLightbulbFilled,bundleIcon.personLightbulbRegular)
-let Search = Fui.bundleIcon(bundleIcon.personSearchFilled, bundleIcon.personSearchRegular)
-let PerformanceReviews = Fui.bundleIcon(bundleIcon.previewLinkFilled, bundleIcon.previewLinkRegular)
-let JobPostings = Fui.bundleIcon(bundleIcon.notePinFilled, bundleIcon.notePinRegular)
-let Interviews = Fui.bundleIcon(bundleIcon.peopleFilled, bundleIcon.peopleRegular)
-let HealthPlans = Fui.bundleIcon(bundleIcon.heartPulseFilled, bundleIcon.heartPulseRegular)
-let TrainingPrograms = Fui.bundleIcon(bundleIcon.boxMultipleFilled, bundleIcon.boxMultipleRegular)
-let CareerDevelopment = Fui.bundleIcon(bundleIcon.peopleStarFilled, bundleIcon.peopleStarRegular)
-let Analytics = Fui.bundleIcon(bundleIcon.dataAreaFilled, bundleIcon.dataAreaRegular)
-let Reports = Fui.bundleIcon(bundleIcon.documentBulletListMultipleFilled,bundleIcon.documentBulletListMultipleRegular)
+let Person = Fui.bundleIcon bundleIcons.person
+let Dashboard = Fui.bundleIcon bundleIcons.board
+let Announcements = Fui.bundleIcon bundleIcons.megaphoneLoud
+let EmployeeSpotlight = Fui.bundleIcon bundleIcons.personLightbulb 
+let Search = Fui.bundleIcon bundleIcons.personSearch
+let PerformanceReviews = Fui.bundleIcon bundleIcons.previewLink
+let JobPostings = Fui.bundleIcon bundleIcons.notePin
+let Interviews = Fui.bundleIcon bundleIcons.people
+let HealthPlans = Fui.bundleIcon bundleIcons.heartPulse
+let TrainingPrograms = Fui.bundleIcon bundleIcons.boxMultiple 
+let CareerDevelopment = Fui.bundleIcon bundleIcons.peopleStar
+let Analytics = Fui.bundleIcon bundleIcons.dataArea
+let Reports = Fui.bundleIcon bundleIcons.documentBulletListMultiple
 
 [<ReactComponent>]
 let NavTest () =
