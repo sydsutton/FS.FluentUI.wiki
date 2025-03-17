@@ -7,9 +7,9 @@
 let MenuTest() =
     let checkedValues, setCheckedValues = React.useState([ "data", [| "add" |]; "info", [| "filterInfo" |] ])
     let isOpen, setIsOpen = React.useState false
-    let AddIcon = Fui.bundleIcon (bundleIcon.addCircleFilled, bundleIcon.addCircleRegular)
-    let DataIcon = Fui.bundleIcon (bundleIcon.dataAreaFilled, bundleIcon.dataAreaRegular)
-    let FunnelIcon = Fui.bundleIcon (bundleIcon.dataFunnelFilled, bundleIcon.dataFunnelRegular)
+    let AddIcon = Fui.bundleIcon bundleIcons.addCircle
+    let DataIcon = Fui.bundleIcon bundleIcons.dataArea
+    let FunnelIcon = Fui.bundleIcon bundleIcons.dataFunnel
 
     Fui.menu [
         menu.checkedValues checkedValues
