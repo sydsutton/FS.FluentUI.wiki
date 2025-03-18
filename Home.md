@@ -132,3 +132,4 @@ None of these examples will be all-encompassing, so please check the official do
 ## FS.FullCalendar 
 
 > * [Calendar/ Draggable](https://github.com/sydsutton/FS.FluentUI/wiki/FullCalendar-Calendar--Draggable)
+> * [Theming](https://github.com/sydsutton/FS.FluentUI/wiki/FullCalendar-Themes)
