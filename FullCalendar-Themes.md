@@ -6,7 +6,7 @@ calendar.themeSystem.standard
 
 ## You can choose a Bootstrap theme that require plugins and html links: 
 
-(In index.html)
+(In index.html's head)
 #### For Bootstrap5: 
 ```html
 <link href='https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css' rel='stylesheet'>
