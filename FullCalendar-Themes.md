@@ -14,7 +14,7 @@ calendar.themeSystem.standard
 ```
 , then: 
 ```fsharp
-calendar.plugins [ Plugin.bootstrap5 ]
+calendar.plugins [ Plugin.bootstrap5Plugin ]
 calendar.themeSystem.bootstrap5
 ```
 #### For Bootstrap4: 
@@ -24,7 +24,7 @@ calendar.themeSystem.bootstrap5
 ```
 , then: 
 ```fsharp
-calendar.plugins [ Plugin.bootstrap ]
+calendar.plugins [ Plugin.bootstrapPlugin ]
 calendar.themeSystem.bootstrap
 ```
 
