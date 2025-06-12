@@ -82,6 +82,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Drawer](https://github.com/sydsutton/FS.FluentUI/wiki/Drawer)
 > * [TeachingPopover](https://github.com/sydsutton/FS.FluentUI/wiki/TeachingPopover)
 > * [Carousel](https://github.com/sydsutton/FS.FluentUI/wiki/Carousel)
+> * [Nav](https://github.com/sydsutton/FS.FluentUI/wiki/Nav)
 
 ### **Display and Status**
 
@@ -124,7 +125,6 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Virtualizer / useStaticVirtualizerMeasure](https://github.com/sydsutton/FS.FluentUI/wiki/Virtualizer---useStaticVirtualizerMeasure)
 > * [VirtualizerScrollView](https://github.com/sydsutton/FS.FluentUI/wiki/VirtualizerScrollView)
 > * VirtualizerScrollViewDynamic  
-> * [Nav](https://github.com/sydsutton/FS.FluentUI/wiki/Nav-(unstable))
 
 ### **Deprecated**
 
