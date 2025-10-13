@@ -24,7 +24,6 @@ let areaChartDataList = [
         lineChartPoints.opacity 1.0
         lineChartPoints.color "orange"
         lineChartPoints.legend "legend2"
-        lineChartPoints.legendShape.pyramid
         lineChartPoints.data [
             [ lineChartDataPoint.x 20; lineChartDataPoint.y 21 ]
             [ lineChartDataPoint.x 25; lineChartDataPoint.y -25 ]
@@ -42,7 +41,6 @@ let areaChartDataList = [
         lineChartPoints.opacity 1.0
         lineChartPoints.color "purple"
         lineChartPoints.legend "legend3"
-        lineChartPoints.legendShape.triangle
         lineChartPoints.data [
             [ lineChartDataPoint.x 20; lineChartDataPoint.y 30 ]
             [ lineChartDataPoint.x 25; lineChartDataPoint.y 35 ]
