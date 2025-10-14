@@ -1,3 +1,7 @@
+
+<img width="672" height="188" alt="image" src="https://github.com/user-attachments/assets/14e2815e-1dc5-4e4f-8110-cb258fbb3672" />
+
+
 ```fsharp
 let basicChartTableHeaders = [
     [ chartTableHeader.value "Product" ]
