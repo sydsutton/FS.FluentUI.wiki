@@ -138,3 +138,4 @@ None of these examples will be all-encompassing, so please check the official do
 ## FS.Charts 
 
 > * [AreaChart](https://github.com/sydsutton/FS.FluentUI/wiki/AreaChart)
+> * [ChartTable](https://github.com/sydsutton/FS.FluentUI/wiki/ChartTable)
