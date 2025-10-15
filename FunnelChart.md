@@ -88,7 +88,7 @@ Fui.funnelChart [
     funnelChart.hideLegend false
     funnelChart.orientation.horizontal
     funnelChart.legendProps [
-        legendProp.canSelectMultipleLegends true
+        legends.canSelectMultipleLegends true
     ]
 ]
 ```
