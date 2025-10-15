@@ -142,3 +142,4 @@ None of these examples will be all-encompassing, so please check the official do
 > * [FunnelChart](https://github.com/sydsutton/FS.FluentUI/wiki/FunnelChart)
 > * [GanttChart](https://github.com/sydsutton/FS.FluentUI/wiki/GanttChart)
 > * [GaugeChart](https://github.com/sydsutton/FS.FluentUI/wiki/GaugeChart)
+> * [GroupedVerticalBarChart](https://github.com/sydsutton/FS.FluentUI/wiki/GroupedVerticalBarChart)
