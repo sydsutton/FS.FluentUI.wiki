@@ -145,3 +145,4 @@ None of these examples will be all-encompassing, so please check the official do
 > * [GroupedVerticalBarChart](https://github.com/sydsutton/FS.FluentUI/wiki/GroupedVerticalBarChart)
 > * [HeatMapChart](https://github.com/sydsutton/FS.FluentUI/wiki/HeatMapChart)
 > * [HorizontalBarChart](https://github.com/sydsutton/FS.FluentUI/wiki/HorizontalBarChart)
+> * [HorizontalBarChartWithAxis](https://github.com/sydsutton/FS.FluentUI/wiki/HorizontalBarChartWithAxis)
