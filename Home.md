@@ -143,3 +143,4 @@ None of these examples will be all-encompassing, so please check the official do
 > * [GanttChart](https://github.com/sydsutton/FS.FluentUI/wiki/GanttChart)
 > * [GaugeChart](https://github.com/sydsutton/FS.FluentUI/wiki/GaugeChart)
 > * [GroupedVerticalBarChart](https://github.com/sydsutton/FS.FluentUI/wiki/GroupedVerticalBarChart)
+> * [HeatMapChart](https://github.com/sydsutton/FS.FluentUI/wiki/HeatMapChart)
