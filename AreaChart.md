@@ -66,9 +66,9 @@ Fui.areaChart [
     areaChart.enableGradient true
     areaChart.enablePerfOptimization true
     areaChart.legendProps [
-        legendProp.allowFocusOnLegends true
-        legendProp.canSelectMultipleLegends true
-        legendProp.centerLegends true
+        legends.allowFocusOnLegends true
+        legends.canSelectMultipleLegends true
+        legends.centerLegends true
     ]
     areaChart.data [
         chartProp.chartTitle "Areachart"
