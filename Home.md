@@ -139,6 +139,7 @@ None of these examples will be all-encompassing, so please check the official do
 
 > * [AreaChart](https://github.com/sydsutton/FS.FluentUI/wiki/AreaChart)
 > * [ChartTable](https://github.com/sydsutton/FS.FluentUI/wiki/ChartTable)
+> * [DonutChart](https://github.com/sydsutton/FS.FluentUI/wiki/DonutChart)
 > * [FunnelChart](https://github.com/sydsutton/FS.FluentUI/wiki/FunnelChart)
 > * [GanttChart](https://github.com/sydsutton/FS.FluentUI/wiki/GanttChart)
 > * [GaugeChart](https://github.com/sydsutton/FS.FluentUI/wiki/GaugeChart)
