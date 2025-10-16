@@ -4,8 +4,8 @@
 ```fsharp
 let horizontalBarChartData = [
     [
-        chartProp.chartTitle "one"
-        chartProp.chartData [
+        chart.chartTitle "one"
+        chart.chartData [
             [
                 chartDataPoint.legend "One.One"
                 chartDataPoint.horizontalBarChartdata [
@@ -30,8 +30,8 @@ let horizontalBarChartData = [
         ]
     ]
     [
-        chartProp.chartTitle "two"
-        chartProp.chartData [
+        chart.chartTitle "two"
+        chart.chartData [
             [
                 chartDataPoint.legend "Two.One"
                 chartDataPoint.horizontalBarChartdata [
@@ -49,8 +49,8 @@ let horizontalBarChartData = [
         ]
     ]
     [
-        chartProp.chartTitle "three"
-        chartProp.chartData [
+        chart.chartTitle "three"
+        chart.chartData [
             [
                 chartDataPoint.legend "Three.One"
                 chartDataPoint.horizontalBarChartdata [
