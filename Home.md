@@ -147,3 +147,4 @@ None of these examples will be all-encompassing, so please check the official do
 > * [HorizontalBarChart](https://github.com/sydsutton/FS.FluentUI/wiki/HorizontalBarChart)
 > * [HorizontalBarChartWithAxis](https://github.com/sydsutton/FS.FluentUI/wiki/HorizontalBarChartWithAxis)
 > * [Legends](https://github.com/sydsutton/FS.FluentUI/wiki/Legends)
+> * [LineChart](https://github.com/sydsutton/FS.FluentUI/wiki/LineChart)
