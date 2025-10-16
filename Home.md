@@ -151,3 +151,4 @@ None of these examples will be all-encompassing, so please check the official do
 > * [LineChart](https://github.com/sydsutton/FS.FluentUI/wiki/LineChart)
 > * [SankeyChart](https://github.com/sydsutton/FS.FluentUI/wiki/SankeyChart)
 > * [ScatterChart](https://github.com/sydsutton/FS.FluentUI/wiki/ScatterChart)
+> * [Sparkline](https://github.com/sydsutton/FS.FluentUI/wiki/Sparkline)
