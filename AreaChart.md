@@ -71,8 +71,8 @@ Fui.areaChart [
         legends.centerLegends true
     ]
     areaChart.data [
-        chartProp.chartTitle "Areachart"
-        chartProp.lineChartData [
+        chart.chartTitle "Areachart"
+        chart.lineChartData [
             yield! areaChartDataList
         ]
     ]
