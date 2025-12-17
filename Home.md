@@ -58,7 +58,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [Tree](https://github.com/sydsutton/FS.FluentUI/wiki/Tree)
 > * [FlatTree / useHeadlessFlatTree_unstable](https://github.com/sydsutton/FS.FluentUI/wiki/FlatTree---useHeadlessFlatTree_unstable)
 > * [List / ListItem](https://github.com/sydsutton/FS.FluentUI/wiki/List---ListItem)
-> * [FixedSizeList](https://github.com/sydsutton/FS.FluentUI/wiki/FixedSizeList)
+> * [VirtualizedList](https://github.com/sydsutton/FS.FluentUI/wiki/VirtualizedList)
 
 ### **Menus and Navigation**
 
