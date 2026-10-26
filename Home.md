@@ -149,6 +149,7 @@ None of these examples will be all-encompassing, so please check the official do
 > * [HorizontalBarChartWithAxis](https://github.com/sydsutton/FS.FluentUI/wiki/HorizontalBarChartWithAxis)
 > * [Legends](https://github.com/sydsutton/FS.FluentUI/wiki/Legends)
 > * [LineChart](https://github.com/sydsutton/FS.FluentUI/wiki/LineChart)
+> * [PolarChart](https://github.com/sydsutton/FS.FluentUI/wiki/PolarChart)
 > * [SankeyChart](https://github.com/sydsutton/FS.FluentUI/wiki/SankeyChart)
 > * [ScatterChart](https://github.com/sydsutton/FS.FluentUI/wiki/ScatterChart)
 > * [Sparkline](https://github.com/sydsutton/FS.FluentUI/wiki/Sparkline)
