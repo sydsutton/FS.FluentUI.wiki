@@ -154,4 +154,5 @@ None of these examples will be all-encompassing, so please check the official do
 > * [ScatterChart](https://github.com/sydsutton/FS.FluentUI/wiki/ScatterChart)
 > * [Sparkline](https://github.com/sydsutton/FS.FluentUI/wiki/Sparkline)
 > * [VerticalBarChart](https://github.com/sydsutton/FS.FluentUI/wiki/VerticalBarChart)
+> * [VerticalStackedBarChart](https://github.com/sydsutton/FS.FluentUI/wiki/VerticalStackedBarChart)
 > * [PolarChart](https://github.com/sydsutton/FS.FluentUI/wiki/PolarChart)
